@@ -45,7 +45,7 @@ OFFICES: dict[str, Office] = {
     "institute": Office("institute", "Academic & Art — Subrealism Institute", {
         "institute.claim_evidence_map": AgentDef("institute-worker", "institute", "Source reader / claim-evidence mapper", _RW)}),
     # The School is a department affiliated to the Institute, with its own permission boundary, records and floor.
-    "school": Office("school", "Okul — Enstitü'ye bağlı dil bölümleri", {
+    "school": Office("school", "Education — Language School", {
         "school.lesson": AgentDef("school-worker", "school", "Almanca Bölümü (My Learning) · lesson reviewer", _RW),
         "school.lesson_plan": AgentDef("school-english-planner", "school", "İngilizce Bölümü (My Teaching) · GNR lesson planner", _RW)}),
 }

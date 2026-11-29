@@ -1,4 +1,4 @@
-# Charter — Okul (School)
+# Charter — Education: Language School
 **Position.** A department **affiliated to the Enstitüt**, with its **own floor, its own department structure and its own permission boundary**. In the core it is the separate office `school`: Institute workers cannot read School decks or attempt logs, and School workers cannot read Institute or O.K. Film sources (tested).
 
 ## Two language departments

@@ -1,38 +1,44 @@
-# Aralık Reels sprinti — Nuova Morio ve Palace
+# Aralık Reels sprinti — Nuovo Mario ve Palace
 
-Hazırlandı: 29 Kasım 2026 (Pazar). Teslim: Pazartesi 30 Kasım 2026.
-İstenen (sahibinin mesajı): Nuova Morio için en az 4 Reel, Palace için 4 Reel, her müşteri için 15 fotoğraf.
+Güncellendi: 29 Kasım 2026 (Pazar). Teslim: Pazartesi 30 Kasım 2026.
+İstenen: Nuovo Mario için en az 4 Reel, Palace için 4 Reel, her müşteri için 15 fotoğraf.
+Düzeltme: müşterinin adı **Nuovo Mario** (ilk sürümde yanlış yazılmıştı); "NM 12.x" Nuovo Mario'nun Aralık kartlarıdır, Palace ayrı kartlardır.
 
-## Kart dağılımı (varsayım — değiştirilebilir)
-Sahibi chat'leri "NM 12.1 … 12.9" diye adlandırdı; hangisinin hangi müşteriye ait olduğunu söylemedi. Şu dağılım varsayıldı:
+## Sahibinin koşulu
+Reel'ler örnek videoya ve onun müziğine göre, **Premiere'de zaten kesilmiş footage'dan seçilerek** kurulur. 12.2, 12.3 ve 12.4 mutfaktan masaya hazırlanışı kronolojik izler.
 
-| Chat | Müşteri | İş |
-| --- | --- | --- |
-| NM 12.1 – 12.4 | Nuova Morio | 4 Reel |
-| NM 12.5 | Nuova Morio | 5. Reel (yedek, “4+”) |
-| NM 12.6 – 12.9 | Palace | 4 Reel |
-| FOTO-NM, FOTO-PAL | her biri | 15 fotoğraf |
-| 00 envanter × 2, 99 teslim | ortak | envanter ve toplu export/QC |
+## Projeden okunan durum
+Kaynak: yüklenen `2026-11_Nuovo_Mario_2.1.prproj` (29.11.2026). Yalnızca proje dosyası okundu; hiçbir görüntü ya da ses izlenmedi, içerik hakkında bir şey bilinmiyor.
 
-## Neden böyle bölündü
-Mevcut otomasyon her Reel'i baştan sona tek chat'te yürütüyor; footage her seferinde yeniden taranıyor ve export tek tek alınıyor. Hızlandıran üç değişiklik:
+| Kart | Sequence | Süre | Örnek video (projede) | Kamera klibi | Durum |
+| --- | --- | --- | --- | --- | --- |
+| NM 12.1 | var | 26,7 sn | 12.1_720w.mp4 (18,2 sn) | 4 + drone | örnekten uzun, tamamlanacak |
+| NM 12.2 | var | 109,0 sn | yok | 48 (C0420–C0476), 84 kesim | kronolojik dizim, kısaltılacak |
+| NM 12.3 | var | 76,8 sn | yok | 24 (C0477–C0521), 38 kesim | kronolojik dizim, kısaltılacak |
+| NM 12.4 | var | 253,6 sn | yok | 67 (C0522–C0602), 104 kesim | kronolojik dizim, kısaltılacak |
+| NM 12.5 | yok | — | — | — | örnek ve konu sorulacak |
+| NM 12.6 | var | 18,6 sn | Cinematic.mp4 (18,4 sn) | 0 | yalnızca örnek ve bitiş karesi |
+| NM 12.7 | var | 48,9 sn | "Flavor in motion…" (12,2 sn) | 6, 9 kesim | hızlı montaj başlanmış |
+| NM 12.8 | var | 16,4 sn | 1.mp4 (11,0 sn) | 1 | neredeyse boş |
+| NM 12.9 | yok | — | — | — | örnek ve konu sorulacak |
 
-1. **Envanter bir kez.** Müşteri başına tek chat footage'ı tarar (proxy, zaman kodlu envanter, seçme havuzu). Dokuz Reel chat'i taramayı tekrar etmez.
-2. **Düşünme paralel, Premiere sıralı.** Konu, kanca, vuruş planı ve seçmeler dokuz chat'te aynı anda ilerler. Premiere tek bir uygulama olduğu için aynı anda yalnızca bir chat ona yazar (`premiere-sirasi.md`). Bu bir varsayımdır: aynı anda iki chat'in Premiere'i sürmesi denenmedi.
-3. **Bitirme toplu.** Look tarifi müşteri başına bir kez yazılır, export ve QC en sonda tek chat'te toplu yapılır.
+Projede ayrıca: 76 sequence, CLIP klasöründe 249 kamera klibi (C0417–C0665). 12.x sequence'larında C0602'den sonraki klipler kullanılmamış. Örnek videolar `Restaurants\Examples` ve `Nuovo Mario\…\Examples` altında; ses efektleri `Nuovo Mario\Sound`.
 
-Fotoğraflar Premiere'e bağlı değildir; baştan itibaren ayrı iki chat'te paralel yürür.
+## Hızlandıran düzen
+1. **Tarama yok.** Seçme havuzu hazır: 12.2–12.4'teki 226 kesim. Envanter chat'ine gerek kalmadı.
+2. **Dört kart en kısa yol:** 12.1, 12.6, 12.7 ve 12.8'in örneği ve müziği zaten sequence'ta. "En az 4" hedefi için önce bunlar.
+3. **Üç kart karar bekliyor:** 12.2, 12.3 ve 12.4 için hangi örneğe göre kısaltılacağı belli değil. 12.5 ve 12.9 hiç açılmamış.
+4. **Düşünme paralel, Premiere sıralı.** Örnek çözümü ve seçme önerisi bütün chat'lerde aynı anda yürür; Premiere'e aynı anda tek chat yazar. İki chat'in aynı anda Premiere'i sürmesi denenmedi; bu bir varsayımdır.
+5. **Export ve QC toplu**, en sonda.
 
 ## Sıra
-1. `00-envanter-nuova-morio.md` ve `00-envanter-palace.md` (art arda; ikisi de Premiere kullanır) · aynı anda `FOTO-NM.md`, `FOTO-PAL.md`
-2. `NM-12.1.md` … `NM-12.9.md` — hepsini aç; konu ve kanca onaylarını ver; Premiere sırası kendiliğinden ilerler
-3. `99-teslim.md`
+1. NM 12.1, 12.6, 12.7, 12.8 · aynı anda FOTO-NM ve FOTO-PAL
+2. PAL 1–4 (Palace footage'ının yeri verilince)
+3. NM 12.2, 12.3, 12.4 (örnekleri atanınca) · NM 12.5 ve 12.9 isteğe bağlı
+4. 99 teslim
 
-## Senin onay vereceğin yerler
-Her Reel'de: konu, kanca seçimi, ekrandaki metin. Müşteri başına: look tarifi. Sonda: export ayarları. Fotoğrafta: 15'lik seçki, logo ve adres.
+## Açık konu: örnek videoların müziği
+Örnek videoların bir kısmı başka hesapların Reel'leri gibi görünüyor (dosya adlarından). Onların müziğini müşterinin ticari Reel'inde kullanmanın lisansı ayrı bir sorudur; bu belge onu çözmez. Karar sahibinindir; gerekirse Legal odasındaki ön tespit akışı ya da bir avukat.
 
 ## Bu sistemin yapmadığı
-Kurguyu bulut oturumu yapamaz: footage ve Premiere iş istasyonundadır ve o klasör bulut oturumlarına açık değildir. Bu dosyalar iş istasyonundaki chat'lere yapıştırılacak başlangıç komutlarıdır. Süreler ölçülmedi; Pazartesi'ye yetişeceğine dair bir garanti yoktur.
-
-## Kullanılan skill'ler
-Hepsi sahibinin 17 Kasım taramasında kurulu görünen kendi skill'leri: `media-analysis`, `premiere-proxy-conform`, `premiere-auto-selects`, `adobe-premiere-pro`, `ok-film-editing-style`, `anthropic-skills:food-reel-menu-1`, `social-media-skills:hook-writer`, `premiere-social-reframe`, `premiere-captions`, `premiere-look-effects`, `premiere-batch-delivery`, `delivery-qc`, `codex:artifact-template-restaurants`, `codex:artifact-template-palace-restaurant-posts`. O taramadaki CA/PA 180+ repoların hiçbiri video kurgusu için değildi; dışarıdan yeni bir repo eklenmedi.
+Kurgu bulut oturumunda yapılamaz: footage ve Premiere iş istasyonundadır. Süreler ölçülmedi; Pazartesi'ye yetişeceğine dair bir garanti yoktur.

@@ -1,8 +1,8 @@
 {
  "snapshot": {
   "schema_version": "0.1",
-  "generated_at": "2026-11-29T02:21:50+00:00",
-  "cursor": 630,
+  "generated_at": "2026-11-29T12:24:47+00:00",
+  "cursor": 656,
   "oldest_cursor": 1,
   "simulation": false,
   "offices": [
@@ -27,7 +27,7 @@
    },
    {
     "id": "school",
-    "name": "Okul — Enstitü'ye bağlı dil bölümleri",
+    "name": "Education — Language School",
     "workflows": [
      "school.lesson",
      "school.lesson_plan"
@@ -298,14 +298,14 @@
     "project": null,
     "title": "NM 12.1 — Nuova Morio · Reel 1",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:08+00:00",
-    "updated_at": "2026-11-29T02:19:08+00:00"
+    "updated_at": "2026-11-29T12:24:43+00:00"
    },
    {
     "task_id": "task_7271ce3326ba4334",
@@ -313,14 +313,14 @@
     "project": null,
     "title": "NM 12.2 — Nuova Morio · Reel 2",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:08+00:00",
-    "updated_at": "2026-11-29T02:19:08+00:00"
+    "updated_at": "2026-11-29T12:24:43+00:00"
    },
    {
     "task_id": "task_3b8faad3db9d44d4",
@@ -328,14 +328,14 @@
     "project": null,
     "title": "NM 12.3 — Nuova Morio · Reel 3",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:08+00:00",
-    "updated_at": "2026-11-29T02:19:08+00:00"
+    "updated_at": "2026-11-29T12:24:43+00:00"
    },
    {
     "task_id": "task_cbfae75fbd0e4023",
@@ -343,14 +343,14 @@
     "project": null,
     "title": "NM 12.4 — Nuova Morio · Reel 4",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:08+00:00",
-    "updated_at": "2026-11-29T02:19:08+00:00"
+    "updated_at": "2026-11-29T12:24:43+00:00"
    },
    {
     "task_id": "task_7c6d100c6a0548c2",
@@ -358,14 +358,14 @@
     "project": null,
     "title": "NM 12.5 — Nuova Morio · Reel 5 (yedek)",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:08+00:00",
-    "updated_at": "2026-11-29T02:19:08+00:00"
+    "updated_at": "2026-11-29T12:24:43+00:00"
    },
    {
     "task_id": "task_d1e59cd2523f4e2a",
@@ -373,14 +373,14 @@
     "project": null,
     "title": "NM 12.6 — Palace · Reel 1",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:09+00:00",
-    "updated_at": "2026-11-29T02:19:09+00:00"
+    "updated_at": "2026-11-29T12:24:44+00:00"
    },
    {
     "task_id": "task_32e20f391fc64b55",
@@ -388,14 +388,14 @@
     "project": null,
     "title": "NM 12.7 — Palace · Reel 2",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:09+00:00",
-    "updated_at": "2026-11-29T02:19:09+00:00"
+    "updated_at": "2026-11-29T12:24:44+00:00"
    },
    {
     "task_id": "task_5f896545ec7341dc",
@@ -403,14 +403,14 @@
     "project": null,
     "title": "NM 12.8 — Palace · Reel 3",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:09+00:00",
-    "updated_at": "2026-11-29T02:19:09+00:00"
+    "updated_at": "2026-11-29T12:24:44+00:00"
    },
    {
     "task_id": "task_984b188259064d0e",
@@ -418,14 +418,14 @@
     "project": null,
     "title": "NM 12.9 — Palace · Reel 4",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "edit",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:09+00:00",
-    "updated_at": "2026-11-29T02:19:09+00:00"
+    "updated_at": "2026-11-29T12:24:44+00:00"
    },
    {
     "task_id": "task_84d4235c8a874b6f",
@@ -433,14 +433,14 @@
     "project": null,
     "title": "FOTO-NM — Nuova Morio · 15 fotoğraf",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "other",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:09+00:00",
-    "updated_at": "2026-11-29T02:19:09+00:00"
+    "updated_at": "2026-11-29T12:24:44+00:00"
    },
    {
     "task_id": "task_244df61a7db74054",
@@ -448,14 +448,14 @@
     "project": null,
     "title": "FOTO-PAL — Palace · 15 fotoğraf",
     "workflow": "okfilm.edit_plan",
-    "state": "draft",
-    "version": 1,
+    "state": "cancelled",
+    "version": 2,
     "due": "2026-11-30",
     "priority": "top",
     "kind": "other",
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:09+00:00",
-    "updated_at": "2026-11-29T02:19:09+00:00"
+    "updated_at": "2026-11-29T12:24:44+00:00"
    },
    {
     "task_id": "task_15e73171e2d44561",
@@ -486,6 +486,231 @@
     "cancel_requested": false,
     "created_at": "2026-11-29T02:19:10+00:00",
     "updated_at": "2026-11-29T02:21:43+00:00"
+   },
+   {
+    "task_id": "task_37ddde824b28423d",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.1 — Nuovo Mario · Reel (örneği sequence'ta)",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:45+00:00",
+    "updated_at": "2026-11-29T12:24:45+00:00"
+   },
+   {
+    "task_id": "task_15ffca85bb9944fa",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.6 — Nuovo Mario · Reel (örneği sequence'ta)",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:45+00:00",
+    "updated_at": "2026-11-29T12:24:45+00:00"
+   },
+   {
+    "task_id": "task_d5d3c104865341d7",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.7 — Nuovo Mario · Reel (örneği sequence'ta)",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:45+00:00",
+    "updated_at": "2026-11-29T12:24:45+00:00"
+   },
+   {
+    "task_id": "task_f2cfc9a4ae4849bb",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.8 — Nuovo Mario · Reel (örneği sequence'ta)",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:45+00:00",
+    "updated_at": "2026-11-29T12:24:45+00:00"
+   },
+   {
+    "task_id": "task_23373fd1723d4734",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.2 — Nuovo Mario · kronolojik dizim, örnek atanacak",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "high",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:45+00:00",
+    "updated_at": "2026-11-29T12:24:45+00:00"
+   },
+   {
+    "task_id": "task_c4b622c9d04447bb",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.3 — Nuovo Mario · kronolojik dizim, örnek atanacak",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "high",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:46+00:00",
+    "updated_at": "2026-11-29T12:24:46+00:00"
+   },
+   {
+    "task_id": "task_ebd0f0afb23c4210",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.4 — Nuovo Mario · kronolojik dizim, örnek atanacak",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "high",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:46+00:00",
+    "updated_at": "2026-11-29T12:24:46+00:00"
+   },
+   {
+    "task_id": "task_1c9887a858bb45c4",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.5 — Nuovo Mario · sequence yok, örnek ve konu sorulacak",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "normal",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:46+00:00",
+    "updated_at": "2026-11-29T12:24:46+00:00"
+   },
+   {
+    "task_id": "task_a481aaecc0e14d26",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.9 — Nuovo Mario · sequence yok, örnek ve konu sorulacak",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "normal",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:46+00:00",
+    "updated_at": "2026-11-29T12:24:46+00:00"
+   },
+   {
+    "task_id": "task_e6dbb77f38624068",
+    "office": "okfilm",
+    "project": null,
+    "title": "PAL 1 — Palace · Reel 1",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:46+00:00",
+    "updated_at": "2026-11-29T12:24:46+00:00"
+   },
+   {
+    "task_id": "task_1ef73d8c6d22448f",
+    "office": "okfilm",
+    "project": null,
+    "title": "PAL 2 — Palace · Reel 2",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:46+00:00",
+    "updated_at": "2026-11-29T12:24:46+00:00"
+   },
+   {
+    "task_id": "task_1e79683a540e4263",
+    "office": "okfilm",
+    "project": null,
+    "title": "PAL 3 — Palace · Reel 3",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:47+00:00",
+    "updated_at": "2026-11-29T12:24:47+00:00"
+   },
+   {
+    "task_id": "task_467a1ed256264c0b",
+    "office": "okfilm",
+    "project": null,
+    "title": "PAL 4 — Palace · Reel 4",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:47+00:00",
+    "updated_at": "2026-11-29T12:24:47+00:00"
+   },
+   {
+    "task_id": "task_ea8cf96abc8e4a8b",
+    "office": "okfilm",
+    "project": null,
+    "title": "FOTO-NM — Nuovo Mario · 15 fotoğraf",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "other",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:47+00:00",
+    "updated_at": "2026-11-29T12:24:47+00:00"
+   },
+   {
+    "task_id": "task_6156135ffe5f48c3",
+    "office": "okfilm",
+    "project": null,
+    "title": "FOTO-PAL — Palace · 15 fotoğraf",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "other",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T12:24:47+00:00",
+    "updated_at": "2026-11-29T12:24:47+00:00"
    }
   ],
   "runs": [
@@ -11431,6 +11656,482 @@
     "artifact_id": "art_2e6fd61f64ea4c90",
     "sha256": "f3d44e1c4462651896bd7ef3668d9c800dc950fbb19215080c1102e3fb6ef8c4"
    }
+  },
+  {
+   "event_id": "evt_ae605f3384e64d60",
+   "schema_version": "0.1",
+   "cursor": 631,
+   "ts": "2026-11-29T12:24:43+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_6ec2ec72ea50408f",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_943cda412c1d45c6",
+   "schema_version": "0.1",
+   "cursor": 632,
+   "ts": "2026-11-29T12:24:43+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_7271ce3326ba4334",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_b4ea8294ee204e34",
+   "schema_version": "0.1",
+   "cursor": 633,
+   "ts": "2026-11-29T12:24:43+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_3b8faad3db9d44d4",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_e9e64450f1ba4743",
+   "schema_version": "0.1",
+   "cursor": 634,
+   "ts": "2026-11-29T12:24:43+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_cbfae75fbd0e4023",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_be6f75aeae114ada",
+   "schema_version": "0.1",
+   "cursor": 635,
+   "ts": "2026-11-29T12:24:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_7c6d100c6a0548c2",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_3b60b836d1644a2d",
+   "schema_version": "0.1",
+   "cursor": 636,
+   "ts": "2026-11-29T12:24:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_d1e59cd2523f4e2a",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_7818b8028ba840ac",
+   "schema_version": "0.1",
+   "cursor": 637,
+   "ts": "2026-11-29T12:24:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_32e20f391fc64b55",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_06fe491dbd2441f5",
+   "schema_version": "0.1",
+   "cursor": 638,
+   "ts": "2026-11-29T12:24:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_5f896545ec7341dc",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_0916857d4add485a",
+   "schema_version": "0.1",
+   "cursor": 639,
+   "ts": "2026-11-29T12:24:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_984b188259064d0e",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_47779d5ba36841a7",
+   "schema_version": "0.1",
+   "cursor": 640,
+   "ts": "2026-11-29T12:24:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_84d4235c8a874b6f",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_3ce7f5f58e154906",
+   "schema_version": "0.1",
+   "cursor": 641,
+   "ts": "2026-11-29T12:24:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_244df61a7db74054",
+   "run_id": null,
+   "type": "task.cancelled",
+   "simulation": false,
+   "payload": {
+    "by": "owner",
+    "acknowledged_by": "core"
+   }
+  },
+  {
+   "event_id": "evt_b05d9eb86dac418f",
+   "schema_version": "0.1",
+   "cursor": 642,
+   "ts": "2026-11-29T12:24:45+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_37ddde824b28423d",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.1 — Nuovo Mario · Reel (örneği sequence'ta)",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_f00bb11816ab49e7",
+   "schema_version": "0.1",
+   "cursor": 643,
+   "ts": "2026-11-29T12:24:45+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15ffca85bb9944fa",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.6 — Nuovo Mario · Reel (örneği sequence'ta)",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_470d9cd61ec44800",
+   "schema_version": "0.1",
+   "cursor": 644,
+   "ts": "2026-11-29T12:24:45+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_d5d3c104865341d7",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.7 — Nuovo Mario · Reel (örneği sequence'ta)",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_2ee0370ac5eb41a6",
+   "schema_version": "0.1",
+   "cursor": 645,
+   "ts": "2026-11-29T12:24:45+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_f2cfc9a4ae4849bb",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.8 — Nuovo Mario · Reel (örneği sequence'ta)",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_e2d6c4044611439e",
+   "schema_version": "0.1",
+   "cursor": 646,
+   "ts": "2026-11-29T12:24:45+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_23373fd1723d4734",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.2 — Nuovo Mario · kronolojik dizim, örnek atanacak",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "high",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_0094efebb5334c54",
+   "schema_version": "0.1",
+   "cursor": 647,
+   "ts": "2026-11-29T12:24:46+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_c4b622c9d04447bb",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.3 — Nuovo Mario · kronolojik dizim, örnek atanacak",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "high",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_47e7a44ef1c842ec",
+   "schema_version": "0.1",
+   "cursor": 648,
+   "ts": "2026-11-29T12:24:46+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_ebd0f0afb23c4210",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.4 — Nuovo Mario · kronolojik dizim, örnek atanacak",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "high",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_d523bf2596924bcf",
+   "schema_version": "0.1",
+   "cursor": 649,
+   "ts": "2026-11-29T12:24:46+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_1c9887a858bb45c4",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.5 — Nuovo Mario · sequence yok, örnek ve konu sorulacak",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "normal",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_49984cda0a084547",
+   "schema_version": "0.1",
+   "cursor": 650,
+   "ts": "2026-11-29T12:24:46+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_a481aaecc0e14d26",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.9 — Nuovo Mario · sequence yok, örnek ve konu sorulacak",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "normal",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_bbef2a14975f43ef",
+   "schema_version": "0.1",
+   "cursor": 651,
+   "ts": "2026-11-29T12:24:46+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_e6dbb77f38624068",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "PAL 1 — Palace · Reel 1",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_fda7424c32884a40",
+   "schema_version": "0.1",
+   "cursor": 652,
+   "ts": "2026-11-29T12:24:46+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_1ef73d8c6d22448f",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "PAL 2 — Palace · Reel 2",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_d700077fdb0144ab",
+   "schema_version": "0.1",
+   "cursor": 653,
+   "ts": "2026-11-29T12:24:47+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_1e79683a540e4263",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "PAL 3 — Palace · Reel 3",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_72595da87b4744e3",
+   "schema_version": "0.1",
+   "cursor": 654,
+   "ts": "2026-11-29T12:24:47+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_467a1ed256264c0b",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "PAL 4 — Palace · Reel 4",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_3f72fc03f302433f",
+   "schema_version": "0.1",
+   "cursor": 655,
+   "ts": "2026-11-29T12:24:47+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_ea8cf96abc8e4a8b",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "FOTO-NM — Nuovo Mario · 15 fotoğraf",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "other",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_9b725ba197d949e8",
+   "schema_version": "0.1",
+   "cursor": 656,
+   "ts": "2026-11-29T12:24:47+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_6156135ffe5f48c3",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "FOTO-PAL — Palace · 15 fotoğraf",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "other",
+    "by": "owner"
+   }
   }
  ],
  "details": {
@@ -12498,6 +13199,51 @@
      "note": "Kişi ve mekân izinleri: Görüntülerde tanınabilir misafir/personel varsa yayın izni (release) alındı mı?"
     }
    ]
+  },
+  "task_37ddde824b28423d": {
+   "evidence": []
+  },
+  "task_15ffca85bb9944fa": {
+   "evidence": []
+  },
+  "task_d5d3c104865341d7": {
+   "evidence": []
+  },
+  "task_f2cfc9a4ae4849bb": {
+   "evidence": []
+  },
+  "task_23373fd1723d4734": {
+   "evidence": []
+  },
+  "task_c4b622c9d04447bb": {
+   "evidence": []
+  },
+  "task_ebd0f0afb23c4210": {
+   "evidence": []
+  },
+  "task_1c9887a858bb45c4": {
+   "evidence": []
+  },
+  "task_a481aaecc0e14d26": {
+   "evidence": []
+  },
+  "task_e6dbb77f38624068": {
+   "evidence": []
+  },
+  "task_1ef73d8c6d22448f": {
+   "evidence": []
+  },
+  "task_1e79683a540e4263": {
+   "evidence": []
+  },
+  "task_467a1ed256264c0b": {
+   "evidence": []
+  },
+  "task_ea8cf96abc8e4a8b": {
+   "evidence": []
+  },
+  "task_6156135ffe5f48c3": {
+   "evidence": []
   }
  },
  "bodies": {

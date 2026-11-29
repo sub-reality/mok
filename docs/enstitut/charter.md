@@ -4,7 +4,7 @@ Fields: philosophy, conceptual art, neuroscience, psychology, history, sociology
 This is the academic and artistic research layer. A handover note to O.K. Film und Medienproduktion is written only when the founder decides to take an idea into production.
 
 ## Affiliated department
-**Okul (School)** is affiliated to the Enstitüt but is a separate department on its own floor with its own records and permissions: Almanca Bölümü (the founder's own learning) and İngilizce Bölümü (his teaching). See `docs/charters/school.md`.
+**Education — Language School** is affiliated to the Enstitüt but is a separate department on its own floor with its own records and permissions: Almanca Bölümü (the founder's own learning) and İngilizce Bölümü (his teaching). See `docs/charters/school.md`.
 
 ## Functions
 - **Ders** — teaches a method and knowledge on a defined topic. A method learned in a course can be used in a project.

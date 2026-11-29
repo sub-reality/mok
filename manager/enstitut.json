@@ -34,9 +34,9 @@
     },
     {
       "id": "okul",
-      "name": "Okul Katı",
+      "name": "Language School Katı",
       "inspired": "özgün dil okulu katı",
-      "floor": "Okul — Enstitü'ye bağlı, ayrı departman"
+      "floor": "Education — Language School"
     }
   ],
   "seats": [

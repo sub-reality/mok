@@ -261,7 +261,7 @@ const fmt = s => { const d = D(s); return d.getDate()+" "+TRM[d.getMonth()]+" "+
 const dayNo = s => Math.round((D(s)-D(PLAN_START))/864e5)+1;
 const uid = p => p+"_"+(crypto.randomUUID ? crypto.randomUUID().replace(/-/g,"").slice(0,16) : Math.random().toString(16).slice(2).padEnd(16,"0"));
 
-const OFFICE = {okfilm:{n:"O.K. Film",long:"Production Company / Agency"}, institute:{n:"Enstitü",long:"Subrealism Institute"}, school:{n:"Okul",long:"Education — School"}};
+const OFFICE = {okfilm:{n:"O.K. Film",long:"Production Company / Agency"}, institute:{n:"Enstitü",long:"Subrealism Institute"}, school:{n:"Education",long:"Language School"}};
 const STATE_TR = {draft:"taslak",queued:"sırada",running:"çalışıyor",awaiting_approval:"onay bekliyor",awaiting_review:"inceleme bekliyor",accepted:"kabul edildi",failed:"başarısız",cancelled:"iptal"};
 const WORKFLOWS = {okfilm:"okfilm.production_plan", institute:"institute.claim_evidence_map", school:"school.lesson"};
 
@@ -480,7 +480,7 @@ function renderChrome(){
   const link = ([k,l]) => { const c = count(k); return `<a href="#${k}" ${k===v?'aria-current="page"':""}><span class="nl">${ico(k)}<span>${l}</span></span>${c==null?"":`<span class="cnt" data-z="${c?0:1}">${c}</span>`}</a>`; };
   $("#nav").innerHTML = VIEWS.map(link).join("");
   $("#btabs").innerHTML = VIEWS.map(([k,l]) => `<a href="#${k}" ${k===v?'aria-current="page"':""}>${l}</a>`).join("");
-  $("#offsw").innerHTML = [["all","Tümü"],["okfilm","O.K. Film"],["institute","Enstitü"],["school","Okul"]].map(([k,l]) => `<button type="button" data-o="${k}" aria-pressed="${S.office===k}">${l}</button>`).join("");
+  $("#offsw").innerHTML = [["all","Tümü"],["okfilm","O.K. Film"],["institute","Enstitü"],["school","Education"]].map(([k,l]) => `<button type="button" data-o="${k}" aria-pressed="${S.office===k}">${l}</button>`).join("");
   document.body.dataset.office = S.office;
   const now = S.mode === "rehearsal" ? rehearsal.clock : TODAY, dn = dayNo(now);
   $("#hdrDate").textContent = fmt(now); $("#hdrDay").textContent = TRD[D(now).getDay()] + (dn>=1&&dn<=90 ? " · Gün "+dn+"/90" : "") + (S.mode==="rehearsal" ? " · prova saati" : "");
@@ -636,12 +636,12 @@ function vTraining(){
   const i = sentenceIdx(), c = DECK[i], done = LS.get("sentence:"+TODAY, null);
   const R = LS.get("routines", {on:false, ok:{}});
   return `<div class="grid">
-    <section class="panel off-school"><div class="lbl">Okul · My Learning · Satz-Trainer — Fokus 4 · Neue Arbeit · kart ${i+1}/${DECK.length}</div>
+    <section class="panel off-school"><div class="lbl">Education · Language School · My Learning · Satz-Trainer — Fokus 4 · Neue Arbeit · kart ${i+1}/${DECK.length}</div>
       <h2 style="margin-top:2px;text-transform:none;font-family:var(--f-paper);font-weight:500;font-size:22px">${esc(c[0])}</h2>
       <form id="sentForm" style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap"><input id="sent-in" style="flex:1 1 260px" placeholder="Almancasını yaz (ae/oe/ue/ss kabul)" autocomplete="off" ${done?"disabled":""} value="${esc(done?.a||"")}">
         <button class="btn go" type="submit" ${done?"disabled":""}>Kontrol et</button><button class="btn" type="button" data-act="sent-hint" ${done?"disabled":""}>İpucu</button></form>
       <div id="sent-out" style="margin-top:8px">${done ? `<p><span class="tag ${done.ok?"v":"x"}">${done.ok?"eşleşti":"eşleşmedi"}</span> <span style="font-family:var(--f-paper);font-size:17px">${esc(c[1])}</span></p><p class="lbl">${esc(c[2])}</p>` : ""}</div>
-      <p class="lbl" style="margin-top:6px">Bu kart yerel bir alıştırmadır ve yalnızca bu cihazda tutulur. Kayıtlı, ipuçlu ders ve sonraki tekrar önerisi Okul ofisinin <span class="mono">school.lesson</span> akışıdır. Ünite ayarı: 4.</p></section>
+      <p class="lbl" style="margin-top:6px">Bu kart yerel bir alıştırmadır ve yalnızca bu cihazda tutulur. Kayıtlı, ipuçlu ders ve sonraki tekrar önerisi Language School ofisinin <span class="mono">school.lesson</span> akışıdır. Ünite ayarı: 4.</p></section>
     <section class="panel"><h3>Ajan değerlendirmeleri</h3><p class="empty">Henüz adlandırılmış bir değerlendirme koşusu yok. Önerilen deney: ofis başına 10, toplam 30 temsilî görev; ölçüt, bütçe ve geri alma kuralı deneyden önce yazılır.</p></section>
     <section class="panel"><div class="lbl">Özel modül · yalnızca bu cihazda · varsayılan kapalı</div><h2>Ritim, spor ve duruş</h2>
       <label class="chk" style="margin-top:8px"><input type="checkbox" id="r-on" ${R.on?"checked":""} style="width:auto"> <span>Kişisel rutinleri ajandamda göster</span></label>
@@ -784,7 +784,7 @@ function vLibrary(){
         <dt>Tanım</dt><dd class="mono" style="font-size:12px">${esc(sel.definition)}</dd>
         ${ROLE_REFS[sel.id] ? `<dt>Referans repolar</dt><dd>${refsHtml(sel.id)}</dd>` : ""}</dl>
       ${i.task ? `<div class="row-actions"><button class="btn" type="button" data-act="open" data-id="${esc(i.task.task_id)}">Gelen Kutusu'nda aç</button></div>` : ""}`; }
-  return `<div class="split lib"><section class="panel"><div class="lbl">${esc(room.floor)} · ${room.floor === "Kütüphane" ? esc(room.inspired) + "’den esinlenildi" : (room.id === "enstitu" ? "kütüphaneden ayrı kat: kürsü, seminer ve proje odaları" : room.id === "okul" ? "kütüphaneden ayrı kat, iki dil bölümü" : "kütüphaneden ayrı kat, her rol kendi odasında")}</div>
+  return `<div class="split lib"><section class="panel"><div class="lbl">${esc(room.floor)} · ${room.floor === "Kütüphane" ? esc(room.inspired) + "’den esinlenildi" : (room.id === "enstitu" ? "kütüphaneden ayrı kat: kürsü, seminer ve proje odaları" : room.id === "okul" ? "Enstitü'ye bağlı, ayrı departman ve kat: iki dil bölümü" : "kütüphaneden ayrı kat, her rol kendi odasında")}</div>
       <div class="row-actions" style="margin:6px 0 10px" role="group" aria-label="Kat ve mekân">${[...new Set(ENST.rooms.map(r => r.floor))].map(f => `<span class="lbl" style="align-self:center">${esc(f)}:</span>` + ENST.rooms.filter(r => r.floor === f).map(r => `<button class="btn sm" type="button" data-act="room" data-id="${r.id}" aria-pressed="${r.id===room.id}">${esc(r.name)}</button>`).join("")).join("")}</div>
       <div id="libStage" class="stage" aria-label="${esc(room.name)} — üç boyutlu görünüm. Koltukların tamamı aşağıdaki listede."></div>
       <p class="lbl" style="margin-top:6px">Sürükle: döndür · tekerlek ya da iki parmak: yakınlaş · koltuğa dokun: ayrıntı. Oturan figür, o ajanın çekirdekte kayıtlı bir görevi olduğunu gösterir; canlı bir çalışma animasyonu değildir.</p>
@@ -1005,7 +1005,7 @@ document.addEventListener("click", async e => {
   if(a === "ink-clear"){ LS.del("ink:"+agDay); return render(); }
   if(a === "penonly"){ penOnly = !penOnly; LS.set("penOnly", penOnly); return render(); }
   if(a === "goal-task"){ const g = goals().find(x => x.id === id); const due = g.day ? addDays(PLAN_START, g.day-1) : g.next.date;
-    if(g.office === "school") return toast("Okul hedefleri ders akışıyla ilerler; görev komutu hazırlanmadı.");
+    if(g.office === "school") return toast("Language School hedefleri ders akışıyla ilerler; görev komutu hazırlanmadı.");
     return submit(buildCommand(g.office, "task.create", {title:g.t, workflow:WORKFLOWS[g.office], due, kind:"research", priority:"normal"}), "Yeni görev: "+g.t); }
   if(a === "goal-date"){ $("#goalForm").innerHTML = `<form class="f" id="gForm" data-id="${id}" style="margin-top:10px"><label>Sonraki somut adım<input id="g-step" required maxlength="160"></label><label>Tarih<input id="g-date" type="date" required min="${TODAY}"></label><button class="btn go" type="submit">Kaydet</button></form>`; $("#g-step").focus(); return; }
   if(a === "enter-sim"){ if(S.mode !== "rehearsal") setMode("rehearsal"); return; }
