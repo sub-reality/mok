@@ -1,6 +1,6 @@
 {
   "name": "Enstitüt – Library",
-  "note": "Presentation data owned by the manager: who sits where. Status shown at a seat always comes from the core read model, never from this file. 'open' is a question not yet registered as a core task. The library rooms seat only Institute staff. O.K. Film has its own floor with one room per role. The School is affiliated to the Institute but has its own floor with two language departments.",
+  "note": "Presentation data owned by the manager: who sits where. Status shown at a seat always comes from the core read model, never from this file. 'open' is a question not yet registered as a core task. The library rooms seat only Institute staff. O.K. Film has its own floor with one room per role. The School is affiliated to the Institute but has its own floor with two language departments. The Institute also has its own floor (chair room, seminar room, project room); the library keeps its reading seats.",
   "rooms": [
     {
       "id": "okuma",
@@ -19,6 +19,12 @@
       "name": "Avizeli Salon",
       "inspired": "Szabó Ervin Kütüphanesi, Budapeşte",
       "floor": "Kütüphane"
+    },
+    {
+      "id": "enstitu",
+      "name": "Enstitü Katı",
+      "inspired": "özgün akademik kat",
+      "floor": "Enstitü — akademik ve sanatsal araştırma"
     },
     {
       "id": "okfilm",
@@ -42,6 +48,18 @@
       "room": "kabin",
       "slot": 2,
       "place": "Arbeitskabine 5.16",
+      "project": "pilot-01",
+      "definition": ".claude/agents/mentor.md",
+      "open": "Pilot 01 — Bleu'de konçerto teması ikinci kez duyulduğunda görüntü nasıl değişiyor?"
+    },
+    {
+      "id": "iris-kursu",
+      "name": "Dr. Iris Dauer",
+      "role": "Felsefe ve Estetik Kürsüsü · kürsü başkanı",
+      "office": "institute",
+      "room": "enstitu",
+      "slot": 0,
+      "place": "Kürsü odası",
       "project": "pilot-01",
       "definition": ".claude/agents/mentor.md",
       "open": "Pilot 01 — Bleu'de konçerto teması ikinci kez duyulduğunda görüntü nasıl değişiyor?"
@@ -75,9 +93,9 @@
       "name": "institute-worker",
       "role": "Kaynak okuyucu · iddia-kanıt haritası",
       "office": "institute",
-      "room": "okuma",
-      "slot": 12,
-      "place": "Teras 3 · soldan birinci koltuk",
+      "room": "enstitu",
+      "slot": 2,
+      "place": "Proje odası · Pilot 01 masası",
       "agent": "institute-worker",
       "definition": ".claude/agents/institute-worker.md"
     },
