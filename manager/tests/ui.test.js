@@ -43,8 +43,8 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); 
   await p.keyboard.press('Space'); await p.keyboard.press('Space');
   ok(await p.evaluate(() => S.snap.simulation === true && S.snap.tasks.every(t => t.title.startsWith('[PROVA]'))), 'rehearsal uses only synthetic, labelled tasks');
   ok(await p.evaluate(() => xp()) === 0, 'rehearsal acceptances give no XP');
-  await p.click('[data-act="exit-sim"]'); await p.waitForFunction(() => S.mode === 'fixture' && S.snap.simulation === false && S.snap.tasks.length === 9);
-  ok(await p.evaluate(() => S.snap.simulation === false && S.snap.tasks.length === 9), 'leaving rehearsal restores the recording untouched');
+  await p.click('[data-act="exit-sim"]'); await p.waitForFunction(() => S.mode === 'fixture' && S.snap.simulation === false && S.snap.tasks.length === 22);
+  ok(await p.evaluate(() => S.snap.simulation === false && S.snap.tasks.length === 22), 'leaving rehearsal restores the recording untouched');
   // agenda + ink
   await p.goto(base + '#ajanda'); await p.waitForSelector('#ink');
   const box = await p.locator('#ink').boundingBox();
@@ -58,7 +58,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); 
   await p.goto(base + '#portal'); await p.click('#modeBtn'); await p.fill('#c-url', 'http://127.0.0.1:9'); await p.fill('#c-token', 'x'); await p.click('#connForm button[type=submit]');
   await p.waitForSelector('.modebadge.stale');
   ok((await p.locator('#banner').innerText()).includes('ulaşılamıyor'), 'unreachable core shows a stale banner');
-  ok(await p.evaluate(() => S.snap.tasks.length === 9), 'last known state is kept, nothing invented');
+  ok(await p.evaluate(() => S.snap.tasks.length === 22), 'last known state is kept, nothing invented');
   // all screens render; no date before the plan start in planning cards
   // library rooms
   await p.goto(base + '#kutuphane'); await p.waitForSelector('#libCanvas');

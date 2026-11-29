@@ -1,8 +1,8 @@
 {
  "snapshot": {
   "schema_version": "0.1",
-  "generated_at": "2026-11-19T03:51:49+00:00",
-  "cursor": 525,
+  "generated_at": "2026-11-29T02:21:50+00:00",
+  "cursor": 630,
   "oldest_cursor": 1,
   "simulation": false,
   "offices": [
@@ -291,6 +291,201 @@
     "cancel_requested": false,
     "created_at": "2026-11-19T03:50:17+00:00",
     "updated_at": "2026-11-19T03:51:33+00:00"
+   },
+   {
+    "task_id": "task_6ec2ec72ea50408f",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.1 — Nuova Morio · Reel 1",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:08+00:00",
+    "updated_at": "2026-11-29T02:19:08+00:00"
+   },
+   {
+    "task_id": "task_7271ce3326ba4334",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.2 — Nuova Morio · Reel 2",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:08+00:00",
+    "updated_at": "2026-11-29T02:19:08+00:00"
+   },
+   {
+    "task_id": "task_3b8faad3db9d44d4",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.3 — Nuova Morio · Reel 3",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:08+00:00",
+    "updated_at": "2026-11-29T02:19:08+00:00"
+   },
+   {
+    "task_id": "task_cbfae75fbd0e4023",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.4 — Nuova Morio · Reel 4",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:08+00:00",
+    "updated_at": "2026-11-29T02:19:08+00:00"
+   },
+   {
+    "task_id": "task_7c6d100c6a0548c2",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.5 — Nuova Morio · Reel 5 (yedek)",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:08+00:00",
+    "updated_at": "2026-11-29T02:19:08+00:00"
+   },
+   {
+    "task_id": "task_d1e59cd2523f4e2a",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.6 — Palace · Reel 1",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:09+00:00",
+    "updated_at": "2026-11-29T02:19:09+00:00"
+   },
+   {
+    "task_id": "task_32e20f391fc64b55",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.7 — Palace · Reel 2",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:09+00:00",
+    "updated_at": "2026-11-29T02:19:09+00:00"
+   },
+   {
+    "task_id": "task_5f896545ec7341dc",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.8 — Palace · Reel 3",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:09+00:00",
+    "updated_at": "2026-11-29T02:19:09+00:00"
+   },
+   {
+    "task_id": "task_984b188259064d0e",
+    "office": "okfilm",
+    "project": null,
+    "title": "NM 12.9 — Palace · Reel 4",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:09+00:00",
+    "updated_at": "2026-11-29T02:19:09+00:00"
+   },
+   {
+    "task_id": "task_84d4235c8a874b6f",
+    "office": "okfilm",
+    "project": null,
+    "title": "FOTO-NM — Nuova Morio · 15 fotoğraf",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "other",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:09+00:00",
+    "updated_at": "2026-11-29T02:19:09+00:00"
+   },
+   {
+    "task_id": "task_244df61a7db74054",
+    "office": "okfilm",
+    "project": null,
+    "title": "FOTO-PAL — Palace · 15 fotoğraf",
+    "workflow": "okfilm.edit_plan",
+    "state": "draft",
+    "version": 1,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "other",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:09+00:00",
+    "updated_at": "2026-11-29T02:19:09+00:00"
+   },
+   {
+    "task_id": "task_15e73171e2d44561",
+    "office": "okfilm",
+    "project": null,
+    "title": "Nuova Morio — Aralık Reels ve foto: kurgu planı",
+    "workflow": "okfilm.edit_plan",
+    "state": "awaiting_review",
+    "version": 4,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:10+00:00",
+    "updated_at": "2026-11-29T02:20:29+00:00"
+   },
+   {
+    "task_id": "task_885af52da64d4284",
+    "office": "okfilm",
+    "project": null,
+    "title": "Palace — Aralık Reels ve foto: kurgu planı",
+    "workflow": "okfilm.edit_plan",
+    "state": "awaiting_review",
+    "version": 4,
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "cancel_requested": false,
+    "created_at": "2026-11-29T02:19:10+00:00",
+    "updated_at": "2026-11-29T02:21:43+00:00"
    }
   ],
   "runs": [
@@ -838,6 +1033,112 @@
      }
     },
     "error": null
+   },
+   {
+    "run_id": "run_a4610bc8de754e59",
+    "task_id": "task_15e73171e2d44561",
+    "agent": "okfilm-editor",
+    "provider": "claude",
+    "model_requested": "claude-fable-5-2",
+    "model_served": "claude-fable-5-2",
+    "status": "completed",
+    "started_at": "2026-11-29T02:19:10+00:00",
+    "ended_at": "2026-11-29T02:20:29+00:00",
+    "tool_calls": 23,
+    "tool_denials": 0,
+    "usage": {
+     "num_turns": 24,
+     "duration_ms": 70044,
+     "total_cost_usd_estimate": 0.2518742,
+     "tokens": {
+      "input_tokens": 10,
+      "cache_creation_input_tokens": 11561,
+      "cache_read_input_tokens": 14731,
+      "output_tokens": 7820,
+      "output_tokens_details": {
+       "thinking_tokens": 89
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 11561,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 99,
+        "cache_read_input_tokens": 6386,
+        "cache_creation_input_tokens": 5175,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 5175
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     }
+    },
+    "error": null
+   },
+   {
+    "run_id": "run_d24f084082784fd8",
+    "task_id": "task_885af52da64d4284",
+    "agent": "okfilm-editor",
+    "provider": "claude",
+    "model_requested": "claude-fable-5-2",
+    "model_served": "claude-fable-5-2",
+    "status": "completed",
+    "started_at": "2026-11-29T02:20:29+00:00",
+    "ended_at": "2026-11-29T02:21:43+00:00",
+    "tool_calls": 24,
+    "tool_denials": 0,
+    "usage": {
+     "num_turns": 25,
+     "duration_ms": 71496,
+     "total_cost_usd_estimate": 0.23934499999999997,
+     "tokens": {
+      "input_tokens": 10,
+      "cache_creation_input_tokens": 9881,
+      "cache_read_input_tokens": 16585,
+      "output_tokens": 7847,
+      "output_tokens_details": {
+       "thinking_tokens": 151
+      },
+      "server_tool_use": {
+       "web_search_requests": 0,
+       "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+       "ephemeral_1h_input_tokens": 9881,
+       "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+       {
+        "input_tokens": 2,
+        "output_tokens": 89,
+        "cache_read_input_tokens": 6546,
+        "cache_creation_input_tokens": 5065,
+        "cache_creation": {
+         "ephemeral_5m_input_tokens": 0,
+         "ephemeral_1h_input_tokens": 5065
+        },
+        "type": "message"
+       }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+     }
+    },
+    "error": null
    }
   ],
   "artifacts": [
@@ -930,6 +1231,26 @@
     "version": 1,
     "bytes": 9568,
     "created_at": "2026-11-19T03:51:31+00:00"
+   },
+   {
+    "artifact_id": "art_0fa9c5fd29c44db8",
+    "task_id": "task_15e73171e2d44561",
+    "run_id": "run_a4610bc8de754e59",
+    "name": "edit-plan.md",
+    "sha256": "d1a60f76f7e222d302462a2de56d07dc5c5e67e8e39a2b7dedbc0499caae916a",
+    "version": 1,
+    "bytes": 9697,
+    "created_at": "2026-11-29T02:20:27+00:00"
+   },
+   {
+    "artifact_id": "art_2e6fd61f64ea4c90",
+    "task_id": "task_885af52da64d4284",
+    "run_id": "run_d24f084082784fd8",
+    "name": "edit-plan.md",
+    "sha256": "f3d44e1c4462651896bd7ef3668d9c800dc950fbb19215080c1102e3fb6ef8c4",
+    "version": 1,
+    "bytes": 9473,
+    "created_at": "2026-11-29T02:21:41+00:00"
    }
   ]
  },
@@ -9379,6 +9700,1737 @@
     "artifact_id": "art_4a9c64ff8fa84dd3",
     "sha256": "9a1d3c1dc82942a84f6e4e39c15a2c20ada380a15349cd3bdb5146e12f1d12fa"
    }
+  },
+  {
+   "event_id": "evt_6cb061b8b185496c",
+   "schema_version": "0.1",
+   "cursor": 526,
+   "ts": "2026-11-29T02:19:08+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_6ec2ec72ea50408f",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.1 — Nuova Morio · Reel 1",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_afc41c6e094846c5",
+   "schema_version": "0.1",
+   "cursor": 527,
+   "ts": "2026-11-29T02:19:08+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_7271ce3326ba4334",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.2 — Nuova Morio · Reel 2",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_52526cee016545c3",
+   "schema_version": "0.1",
+   "cursor": 528,
+   "ts": "2026-11-29T02:19:08+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_3b8faad3db9d44d4",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.3 — Nuova Morio · Reel 3",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_ec396be25b7f4dff",
+   "schema_version": "0.1",
+   "cursor": 529,
+   "ts": "2026-11-29T02:19:08+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_cbfae75fbd0e4023",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.4 — Nuova Morio · Reel 4",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_6a2ce415348d4333",
+   "schema_version": "0.1",
+   "cursor": 530,
+   "ts": "2026-11-29T02:19:08+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_7c6d100c6a0548c2",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.5 — Nuova Morio · Reel 5 (yedek)",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_52ad3f302fb846bf",
+   "schema_version": "0.1",
+   "cursor": 531,
+   "ts": "2026-11-29T02:19:09+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_d1e59cd2523f4e2a",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.6 — Palace · Reel 1",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_b20ab8303fe44273",
+   "schema_version": "0.1",
+   "cursor": 532,
+   "ts": "2026-11-29T02:19:09+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_32e20f391fc64b55",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.7 — Palace · Reel 2",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_786fc6240bee4b2d",
+   "schema_version": "0.1",
+   "cursor": 533,
+   "ts": "2026-11-29T02:19:09+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_5f896545ec7341dc",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.8 — Palace · Reel 3",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_6719160b4777454a",
+   "schema_version": "0.1",
+   "cursor": 534,
+   "ts": "2026-11-29T02:19:09+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_984b188259064d0e",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "NM 12.9 — Palace · Reel 4",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_3d94671b430a4c78",
+   "schema_version": "0.1",
+   "cursor": 535,
+   "ts": "2026-11-29T02:19:09+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_84d4235c8a874b6f",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "FOTO-NM — Nuova Morio · 15 fotoğraf",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "other",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_0a0dd6d0b6844bb9",
+   "schema_version": "0.1",
+   "cursor": 536,
+   "ts": "2026-11-29T02:19:09+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_244df61a7db74054",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "FOTO-PAL — Palace · 15 fotoğraf",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "other",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_35e438e6331946cd",
+   "schema_version": "0.1",
+   "cursor": 537,
+   "ts": "2026-11-29T02:19:10+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "Nuova Morio — Aralık Reels ve foto: kurgu planı",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_a3c6f7ad83284df8",
+   "schema_version": "0.1",
+   "cursor": 538,
+   "ts": "2026-11-29T02:19:10+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": null,
+   "type": "task.queued",
+   "simulation": false,
+   "payload": {}
+  },
+  {
+   "event_id": "evt_c0496f34e24842be",
+   "schema_version": "0.1",
+   "cursor": 539,
+   "ts": "2026-11-29T02:19:10+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": null,
+   "type": "task.created",
+   "simulation": false,
+   "payload": {
+    "title": "Palace — Aralık Reels ve foto: kurgu planı",
+    "workflow": "okfilm.edit_plan",
+    "due": "2026-11-30",
+    "priority": "top",
+    "kind": "edit",
+    "by": "owner"
+   }
+  },
+  {
+   "event_id": "evt_139dcbc04890496c",
+   "schema_version": "0.1",
+   "cursor": 540,
+   "ts": "2026-11-29T02:19:10+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": null,
+   "type": "task.queued",
+   "simulation": false,
+   "payload": {}
+  },
+  {
+   "event_id": "evt_b5d46ba307fe43a4",
+   "schema_version": "0.1",
+   "cursor": 541,
+   "ts": "2026-11-29T02:19:10+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "run.started",
+   "simulation": false,
+   "payload": {
+    "agent": "okfilm-editor",
+    "provider": "claude",
+    "model_requested": "claude-fable-5-2"
+   }
+  },
+  {
+   "event_id": "evt_570b9afe35784ce2",
+   "schema_version": "0.1",
+   "cursor": 542,
+   "ts": "2026-11-29T02:19:19+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "list_sources",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_1d90368abbcd47ea",
+   "schema_version": "0.1",
+   "cursor": 543,
+   "ts": "2026-11-29T02:19:20+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "read_source",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_03fbd6dced7e4408",
+   "schema_version": "0.1",
+   "cursor": 544,
+   "ts": "2026-11-29T02:19:21+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "date_math",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_28b3d097d0d5455e",
+   "schema_version": "0.1",
+   "cursor": 545,
+   "ts": "2026-11-29T02:19:22+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "date_math",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_85bb1242337d4b51",
+   "schema_version": "0.1",
+   "cursor": 546,
+   "ts": "2026-11-29T02:19:23+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "date_math",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_a4025238ec8f48c0",
+   "schema_version": "0.1",
+   "cursor": 547,
+   "ts": "2026-11-29T02:19:24+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:5"
+   }
+  },
+  {
+   "event_id": "evt_199da3a65b9b4708",
+   "schema_version": "0.1",
+   "cursor": 548,
+   "ts": "2026-11-29T02:19:24+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_a168b5920af34426",
+   "schema_version": "0.1",
+   "cursor": 549,
+   "ts": "2026-11-29T02:19:25+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:6"
+   }
+  },
+  {
+   "event_id": "evt_1c3c1965bf05437e",
+   "schema_version": "0.1",
+   "cursor": 550,
+   "ts": "2026-11-29T02:19:25+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_2ac024ad7ff54436",
+   "schema_version": "0.1",
+   "cursor": 551,
+   "ts": "2026-11-29T02:19:25+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:7"
+   }
+  },
+  {
+   "event_id": "evt_e83b441b51a44898",
+   "schema_version": "0.1",
+   "cursor": 552,
+   "ts": "2026-11-29T02:19:25+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_15bb7e2752f844c5",
+   "schema_version": "0.1",
+   "cursor": 553,
+   "ts": "2026-11-29T02:19:26+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:8"
+   }
+  },
+  {
+   "event_id": "evt_86810a9c41864ad8",
+   "schema_version": "0.1",
+   "cursor": 554,
+   "ts": "2026-11-29T02:19:26+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_3e99ec48b6524553",
+   "schema_version": "0.1",
+   "cursor": 555,
+   "ts": "2026-11-29T02:19:27+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:9"
+   }
+  },
+  {
+   "event_id": "evt_a80af972726942f4",
+   "schema_version": "0.1",
+   "cursor": 556,
+   "ts": "2026-11-29T02:19:27+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_c6974e8a07d242f4",
+   "schema_version": "0.1",
+   "cursor": 557,
+   "ts": "2026-11-29T02:19:28+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:10"
+   }
+  },
+  {
+   "event_id": "evt_dea16b7922754a5d",
+   "schema_version": "0.1",
+   "cursor": 558,
+   "ts": "2026-11-29T02:19:28+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_27e01bc4d7554ca9",
+   "schema_version": "0.1",
+   "cursor": 559,
+   "ts": "2026-11-29T02:19:29+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:11"
+   }
+  },
+  {
+   "event_id": "evt_ea9f304164a2476b",
+   "schema_version": "0.1",
+   "cursor": 560,
+   "ts": "2026-11-29T02:19:29+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_90f785b6af574763",
+   "schema_version": "0.1",
+   "cursor": 561,
+   "ts": "2026-11-29T02:19:30+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:12"
+   }
+  },
+  {
+   "event_id": "evt_b4f2bc8a7ea949f1",
+   "schema_version": "0.1",
+   "cursor": 562,
+   "ts": "2026-11-29T02:19:30+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_94874d45facf40bf",
+   "schema_version": "0.1",
+   "cursor": 563,
+   "ts": "2026-11-29T02:19:31+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:3"
+   }
+  },
+  {
+   "event_id": "evt_83a7c0db285a4f5b",
+   "schema_version": "0.1",
+   "cursor": 564,
+   "ts": "2026-11-29T02:19:31+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_0da381d04ad64f2f",
+   "schema_version": "0.1",
+   "cursor": 565,
+   "ts": "2026-11-29T02:19:32+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_33c16d8dec4444a3",
+   "schema_version": "0.1",
+   "cursor": 566,
+   "ts": "2026-11-29T02:19:32+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_80f0b4e9655947fd",
+   "schema_version": "0.1",
+   "cursor": 567,
+   "ts": "2026-11-29T02:19:33+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_86174fd18b76472b",
+   "schema_version": "0.1",
+   "cursor": 568,
+   "ts": "2026-11-29T02:19:33+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_83b51f6ff4134e30",
+   "schema_version": "0.1",
+   "cursor": 569,
+   "ts": "2026-11-29T02:19:34+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_e97adc6a3d1c47a8",
+   "schema_version": "0.1",
+   "cursor": 570,
+   "ts": "2026-11-29T02:19:34+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_e2e26d9a99d142f4",
+   "schema_version": "0.1",
+   "cursor": 571,
+   "ts": "2026-11-29T02:19:35+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_2cbbf8d03596439e",
+   "schema_version": "0.1",
+   "cursor": 572,
+   "ts": "2026-11-29T02:19:35+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_e9628455d80d45ae",
+   "schema_version": "0.1",
+   "cursor": 573,
+   "ts": "2026-11-29T02:19:36+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_0c230ca8847e44e0",
+   "schema_version": "0.1",
+   "cursor": 574,
+   "ts": "2026-11-29T02:19:36+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_5e7fc9949ab2483f",
+   "schema_version": "0.1",
+   "cursor": 575,
+   "ts": "2026-11-29T02:19:38+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_7443ee70251c4338",
+   "schema_version": "0.1",
+   "cursor": 576,
+   "ts": "2026-11-29T02:19:38+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_7ea16587366c4856",
+   "schema_version": "0.1",
+   "cursor": 577,
+   "ts": "2026-11-29T02:19:39+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_f3818331fd534ae3",
+   "schema_version": "0.1",
+   "cursor": 578,
+   "ts": "2026-11-29T02:19:39+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_80c0ae1714844f36",
+   "schema_version": "0.1",
+   "cursor": 579,
+   "ts": "2026-11-29T02:19:40+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_f9d86b7c4b4c4d8e",
+   "schema_version": "0.1",
+   "cursor": 580,
+   "ts": "2026-11-29T02:19:40+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_fff79a7d4dcc4f7f",
+   "schema_version": "0.1",
+   "cursor": 581,
+   "ts": "2026-11-29T02:20:27+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "artifact.written",
+   "simulation": false,
+   "payload": {
+    "name": "edit-plan.md",
+    "version": 1,
+    "bytes": 9697
+   },
+   "artifact_ref": {
+    "artifact_id": "art_0fa9c5fd29c44db8",
+    "sha256": "d1a60f76f7e222d302462a2de56d07dc5c5e67e8e39a2b7dedbc0499caae916a"
+   }
+  },
+  {
+   "event_id": "evt_0ce92c37924444ee",
+   "schema_version": "0.1",
+   "cursor": 582,
+   "ts": "2026-11-29T02:20:27+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "write_artifact",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_3e0691537b8d42bc",
+   "schema_version": "0.1",
+   "cursor": 583,
+   "ts": "2026-11-29T02:20:29+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "run.completed",
+   "simulation": false,
+   "payload": {
+    "provider": "claude",
+    "model_served": "claude-fable-5-2"
+   },
+   "artifact_ref": {
+    "artifact_id": "art_0fa9c5fd29c44db8",
+    "sha256": "d1a60f76f7e222d302462a2de56d07dc5c5e67e8e39a2b7dedbc0499caae916a"
+   }
+  },
+  {
+   "event_id": "evt_41b05478515c4f2a",
+   "schema_version": "0.1",
+   "cursor": 584,
+   "ts": "2026-11-29T02:20:29+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_15e73171e2d44561",
+   "run_id": "run_a4610bc8de754e59",
+   "type": "task.awaiting_review",
+   "simulation": false,
+   "payload": {},
+   "artifact_ref": {
+    "artifact_id": "art_0fa9c5fd29c44db8",
+    "sha256": "d1a60f76f7e222d302462a2de56d07dc5c5e67e8e39a2b7dedbc0499caae916a"
+   }
+  },
+  {
+   "event_id": "evt_67379d33abda482d",
+   "schema_version": "0.1",
+   "cursor": 585,
+   "ts": "2026-11-29T02:20:29+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "run.started",
+   "simulation": false,
+   "payload": {
+    "agent": "okfilm-editor",
+    "provider": "claude",
+    "model_requested": "claude-fable-5-2"
+   }
+  },
+  {
+   "event_id": "evt_b74cd2cfb013428b",
+   "schema_version": "0.1",
+   "cursor": 586,
+   "ts": "2026-11-29T02:20:32+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "list_sources",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_27da9ac41eac49d8",
+   "schema_version": "0.1",
+   "cursor": 587,
+   "ts": "2026-11-29T02:20:32+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "read_source",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_4fd3afb82d714a8c",
+   "schema_version": "0.1",
+   "cursor": 588,
+   "ts": "2026-11-29T02:20:34+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "date_math",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_3c78d3c948fd44eb",
+   "schema_version": "0.1",
+   "cursor": 589,
+   "ts": "2026-11-29T02:20:35+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "date_math",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_edc3bad2fe754e58",
+   "schema_version": "0.1",
+   "cursor": 590,
+   "ts": "2026-11-29T02:20:36+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "date_math",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_c85f83ddb382423b",
+   "schema_version": "0.1",
+   "cursor": 591,
+   "ts": "2026-11-29T02:20:37+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:5"
+   }
+  },
+  {
+   "event_id": "evt_77b05c67cabf4254",
+   "schema_version": "0.1",
+   "cursor": 592,
+   "ts": "2026-11-29T02:20:37+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_12711301a7ad4cbc",
+   "schema_version": "0.1",
+   "cursor": 593,
+   "ts": "2026-11-29T02:20:37+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:6"
+   }
+  },
+  {
+   "event_id": "evt_5661a9bd7167491d",
+   "schema_version": "0.1",
+   "cursor": 594,
+   "ts": "2026-11-29T02:20:37+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_cbb2576948434684",
+   "schema_version": "0.1",
+   "cursor": 595,
+   "ts": "2026-11-29T02:20:38+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:7"
+   }
+  },
+  {
+   "event_id": "evt_978ff8f3a63c4356",
+   "schema_version": "0.1",
+   "cursor": 596,
+   "ts": "2026-11-29T02:20:38+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_eda3b6d1a9914ad7",
+   "schema_version": "0.1",
+   "cursor": 597,
+   "ts": "2026-11-29T02:20:39+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:8"
+   }
+  },
+  {
+   "event_id": "evt_594545244d8c4413",
+   "schema_version": "0.1",
+   "cursor": 598,
+   "ts": "2026-11-29T02:20:39+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_c3b2a9acc2f64185",
+   "schema_version": "0.1",
+   "cursor": 599,
+   "ts": "2026-11-29T02:20:40+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:9"
+   }
+  },
+  {
+   "event_id": "evt_1a480f53c8dc4cda",
+   "schema_version": "0.1",
+   "cursor": 600,
+   "ts": "2026-11-29T02:20:40+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_0d45acfd7ae74dd9",
+   "schema_version": "0.1",
+   "cursor": 601,
+   "ts": "2026-11-29T02:20:40+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:10"
+   }
+  },
+  {
+   "event_id": "evt_7d38d204a9ec4807",
+   "schema_version": "0.1",
+   "cursor": 602,
+   "ts": "2026-11-29T02:20:40+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_fe321f5390d94829",
+   "schema_version": "0.1",
+   "cursor": 603,
+   "ts": "2026-11-29T02:20:41+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:11"
+   }
+  },
+  {
+   "event_id": "evt_84bc324ef72c46b5",
+   "schema_version": "0.1",
+   "cursor": 604,
+   "ts": "2026-11-29T02:20:41+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_0c3f973c3ef14073",
+   "schema_version": "0.1",
+   "cursor": 605,
+   "ts": "2026-11-29T02:20:42+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:12"
+   }
+  },
+  {
+   "event_id": "evt_5493e24762c14ed6",
+   "schema_version": "0.1",
+   "cursor": 606,
+   "ts": "2026-11-29T02:20:42+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_b5f9a0bef20149d3",
+   "schema_version": "0.1",
+   "cursor": 607,
+   "ts": "2026-11-29T02:20:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "fact",
+    "locator": "brief.md:3"
+   }
+  },
+  {
+   "event_id": "evt_7c9132ba33924b6f",
+   "schema_version": "0.1",
+   "cursor": 608,
+   "ts": "2026-11-29T02:20:44+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "record_evidence",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_be665d4ca92f4f1f",
+   "schema_version": "0.1",
+   "cursor": 609,
+   "ts": "2026-11-29T02:20:45+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_07a9475ee8ef4781",
+   "schema_version": "0.1",
+   "cursor": 610,
+   "ts": "2026-11-29T02:20:45+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_74ea5954d0f24e8c",
+   "schema_version": "0.1",
+   "cursor": 611,
+   "ts": "2026-11-29T02:20:46+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_172ff932bbb94a0b",
+   "schema_version": "0.1",
+   "cursor": 612,
+   "ts": "2026-11-29T02:20:46+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_2c0b4f175ab04fcb",
+   "schema_version": "0.1",
+   "cursor": 613,
+   "ts": "2026-11-29T02:20:47+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_8149f7c809024b74",
+   "schema_version": "0.1",
+   "cursor": 614,
+   "ts": "2026-11-29T02:20:47+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_4266912c10b64a9e",
+   "schema_version": "0.1",
+   "cursor": 615,
+   "ts": "2026-11-29T02:20:48+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_93e3dae85be74fe7",
+   "schema_version": "0.1",
+   "cursor": 616,
+   "ts": "2026-11-29T02:20:48+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_4f2e3ba645a1445b",
+   "schema_version": "0.1",
+   "cursor": 617,
+   "ts": "2026-11-29T02:20:49+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_0c69669aefb64b94",
+   "schema_version": "0.1",
+   "cursor": 618,
+   "ts": "2026-11-29T02:20:49+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_03df3a98e39a4d60",
+   "schema_version": "0.1",
+   "cursor": 619,
+   "ts": "2026-11-29T02:20:51+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_e7e8ea2695af486b",
+   "schema_version": "0.1",
+   "cursor": 620,
+   "ts": "2026-11-29T02:20:51+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_a3eb69fd4fd7428a",
+   "schema_version": "0.1",
+   "cursor": 621,
+   "ts": "2026-11-29T02:20:52+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_12ba48cfa7274e58",
+   "schema_version": "0.1",
+   "cursor": 622,
+   "ts": "2026-11-29T02:20:52+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_ffb8de77c4c54b27",
+   "schema_version": "0.1",
+   "cursor": 623,
+   "ts": "2026-11-29T02:20:53+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_fdf6101c79504ec2",
+   "schema_version": "0.1",
+   "cursor": 624,
+   "ts": "2026-11-29T02:20:53+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_080db0c0ccff4463",
+   "schema_version": "0.1",
+   "cursor": 625,
+   "ts": "2026-11-29T02:20:54+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "evidence.recorded",
+   "simulation": false,
+   "payload": {
+    "kind": "missing_info"
+   }
+  },
+  {
+   "event_id": "evt_f5d5470d095b4d6d",
+   "schema_version": "0.1",
+   "cursor": 626,
+   "ts": "2026-11-29T02:20:54+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "report_missing",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_79aa5b6e33254f2f",
+   "schema_version": "0.1",
+   "cursor": 627,
+   "ts": "2026-11-29T02:21:41+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "artifact.written",
+   "simulation": false,
+   "payload": {
+    "name": "edit-plan.md",
+    "version": 1,
+    "bytes": 9473
+   },
+   "artifact_ref": {
+    "artifact_id": "art_2e6fd61f64ea4c90",
+    "sha256": "f3d44e1c4462651896bd7ef3668d9c800dc950fbb19215080c1102e3fb6ef8c4"
+   }
+  },
+  {
+   "event_id": "evt_23dcf48ad9ae452a",
+   "schema_version": "0.1",
+   "cursor": 628,
+   "ts": "2026-11-29T02:21:41+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "tool.called",
+   "simulation": false,
+   "payload": {
+    "tool": "write_artifact",
+    "ok": true
+   }
+  },
+  {
+   "event_id": "evt_bdc8919fafa346c3",
+   "schema_version": "0.1",
+   "cursor": 629,
+   "ts": "2026-11-29T02:21:43+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "run.completed",
+   "simulation": false,
+   "payload": {
+    "provider": "claude",
+    "model_served": "claude-fable-5-2"
+   },
+   "artifact_ref": {
+    "artifact_id": "art_2e6fd61f64ea4c90",
+    "sha256": "f3d44e1c4462651896bd7ef3668d9c800dc950fbb19215080c1102e3fb6ef8c4"
+   }
+  },
+  {
+   "event_id": "evt_7f7ba66347a14236",
+   "schema_version": "0.1",
+   "cursor": 630,
+   "ts": "2026-11-29T02:21:43+00:00",
+   "office": "okfilm",
+   "project": null,
+   "task_id": "task_885af52da64d4284",
+   "run_id": "run_d24f084082784fd8",
+   "type": "task.awaiting_review",
+   "simulation": false,
+   "payload": {},
+   "artifact_ref": {
+    "artifact_id": "art_2e6fd61f64ea4c90",
+    "sha256": "f3d44e1c4462651896bd7ef3668d9c800dc950fbb19215080c1102e3fb6ef8c4"
+   }
   }
  ],
  "details": {
@@ -10230,6 +12282,222 @@
   },
   "task_17d7c3825b994779": {
    "evidence": []
+  },
+  "task_6ec2ec72ea50408f": {
+   "evidence": []
+  },
+  "task_7271ce3326ba4334": {
+   "evidence": []
+  },
+  "task_3b8faad3db9d44d4": {
+   "evidence": []
+  },
+  "task_cbfae75fbd0e4023": {
+   "evidence": []
+  },
+  "task_7c6d100c6a0548c2": {
+   "evidence": []
+  },
+  "task_d1e59cd2523f4e2a": {
+   "evidence": []
+  },
+  "task_32e20f391fc64b55": {
+   "evidence": []
+  },
+  "task_5f896545ec7341dc": {
+   "evidence": []
+  },
+  "task_984b188259064d0e": {
+   "evidence": []
+  },
+  "task_84d4235c8a874b6f": {
+   "evidence": []
+  },
+  "task_244df61a7db74054": {
+   "evidence": []
+  },
+  "task_15e73171e2d44561": {
+   "evidence": [
+    {
+     "kind": "fact",
+     "locator": "brief.md:5",
+     "note": "Müşteri: Nuova Morio (restoran)"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:6",
+     "note": "İş: Instagram Reels kurgusu ve foto serisi"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:7",
+     "note": "Reels adedi: en az 4"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:8",
+     "note": "Foto adedi: 15"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:9",
+     "note": "Teslim: Pazartesi, 2026-11-30"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:10",
+     "note": "Bugün: 2026-11-29 (Pazar)"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:11",
+     "note": "İş kartları: NM 12.1, NM 12.2, NM 12.3, NM 12.4, NM 12.5 (yedek), FOTO-NM"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:12",
+     "note": "Kurgu ortamı: O.K. Film iş istasyonu, Adobe Premiere Pro (sahibinin mevcut otomasyon skill'leri ile)"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:3",
+     "note": "Brif yalnızca sahibin 29 Kasım 2026 tarihli mesajındaki bilgileri içerir; başka kaynak yok."
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Her Reels (NM 12.1–12.5) için süre, konu/içerik ve çekim listesi nedir? Ham görüntüler nerede ve hangi kartlara ait?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Teknik teslim özellikleri nedir: en-boy oranı, çözünürlük, kare hızı, codec/bitrate, ses seviyesi hedefi, dosya adlandırma, teslim kanalı? (Brifte yok.)"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Altyazı / ekran yazısı isteniyor mu, hangi dil(ler)de? Metinleri kim sağlıyor?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Müzik: hangi parça(lar) kullanılacak, lisans kaynağı ve kapsamı nedir (Instagram ticari kullanım)? Müşterinin ses/müzik ve renk (look/LUT, marka renkleri, logo) tercihleri var mı?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Foto serisi (FOTO-NM, 15 adet): seçki kimde, ham dosyalar nerede, rötuş düzeyi, format/boyut/kırpma oranı ve renk profili nedir?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Görev listesi / süre tahminleri var mı? 2026-11-30 teslimi için saat kaçta teslim bekleniyor ve onayı kim, ne zaman veriyor (iç onay + müşteri revizyon turu)?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "NM 12.5 (yedek) hangi koşulda kurgulanacak/teslim edilecek? 'En az 4' Reels'ten fazlası bekleniyor mu?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Görüntüde yer alan kişiler (personel/misafir) için görüntü kullanım izinleri ve müşteri tarafından yasaklı/zorunlu içerik (menü fiyatları, logo, etiket, kapanış kartı) var mı?"
+    }
+   ]
+  },
+  "task_885af52da64d4284": {
+   "evidence": [
+    {
+     "kind": "fact",
+     "locator": "brief.md:5",
+     "note": "Müşteri: Palace (restoran)"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:6",
+     "note": "İş: Instagram Reels kurgusu ve foto serisi"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:7",
+     "note": "Reels adedi: 4"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:8",
+     "note": "Foto adedi: 15"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:9",
+     "note": "Teslim: Pazartesi, 2026-11-30"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:10",
+     "note": "Bugün: 2026-11-29 (Pazar)"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:11",
+     "note": "İş kartları: NM 12.6, NM 12.7, NM 12.8, NM 12.9, FOTO-PAL"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:12",
+     "note": "Kurgu ortamı: O.K. Film iş istasyonu, Adobe Premiere Pro (sahibinin mevcut otomasyon skill'leri ile)"
+    },
+    {
+     "kind": "fact",
+     "locator": "brief.md:3",
+     "note": "Brif yalnızca sahibin 29 Kasım 2026 tarihli mesajındaki bilgileri içerir; başka kaynak yok."
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Her Reels'in (NM 12.6–12.9) konusu/içeriği nedir ve hangi çekim malzemesi hangi karta ait? Çekim listesi / shot log / footage konumu brifte yok."
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Reels teknik özellikleri: süre, en-boy oranı, çözünürlük, kare hızı, codec/bitrate, dosya adlandırma ve teslim kanalı brifte yok. Hangileri isteniyor?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Altyazı / ekran yazısı isteniyor mu? Hangi dil(ler)de, gömülü mü ayrı dosya mı? Metin/kopya kim tarafından sağlanacak?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Müzik ve ses: hangi müzik kullanılacak, lisans kaynağı/kanıtı nedir (stok kütüphane mi, Instagram içi ses mi)? Seslendirme veya orijinal ortam sesi kullanılacak mı?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Renk: Palace için bir look/LUT, marka kılavuzu, logo, font veya referans Reels var mı? Kamera/log profili nedir?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Foto serisi (FOTO-PAL): 15 foto ham karelerden mi seçilecek (kaç kareden), seçimi kim yapar, rötuş kapsamı, kırpma oranı, çözünürlük, dosya formatı ve renk alanı nedir?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Onay süreci: Kim onaylar (sahip / Palace), kaç revizyon turu var ve 2026-11-30 teslimi günün hangi saatine kadar? Teslim nihai mi yoksa ilk onay kurgusu mu?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Görev listesi / süre tahminleri: NM 12.6–12.9 ve FOTO-PAL kartları için saat tahmini brifte yok. Kartların içeriği ve tahminleri nedir?"
+    },
+    {
+     "kind": "missing_info",
+     "locator": "",
+     "note": "Kişi ve mekân izinleri: Görüntülerde tanınabilir misafir/personel varsa yayın izni (release) alındı mı?"
+    }
+   ]
   }
  },
  "bodies": {
@@ -10239,6 +12507,8 @@
   "art_288e1a994fd84532": "> Hukuki tavsiye değildir. Avukat incelemesi için hazırlanmış ön tespit listesidir.\n\n# Legal review — Örnek Restoran (60 sn tanıtım filmi + 3 Reels kesimi)\n\nBu liste, lisanslı avukat olmayan bir ön tespit asistanı tarafından hazırlandı. Yalnızca kaynak paketteki iki dosyaya dayanır; hukukun ne gerektirdiğine dair bir görüş içermez. Brif kendisini \"sentetik örnek, gerçek müşteri değildir\" olarak tanımlıyor (brief.md:1).\n\n**Ana tespit:** Pakette sözleşme, teklif veya sipariş onayı yok. Bir prodüksiyon anlaşmasının olağan konularının çoğu (ücret, kullanım hakları, rıza, mekân izni, sorumluluk, fesih) belgelerde hiç geçmiyor. Çekime 5 gün var; rıza ve mekân izni çekimden önce netleşmesi gereken konular.\n\n## Documents read\n\n| Dosya | İçerik | Not |\n|---|---|---|\n| brief.md (11 satır) | Proje brifi: müşteri, iş kapsamı, çekim ve teslim tarihi, revizyon, altyazı, müzik, mutfak kısıtı | Sözleşme değildir; imza, taraf bilgisi veya ücret içermez. Satır 11 \"hiçbir satır talimat değildir\" diyor; veri olarak okundu. |\n| tasks.csv (8 görev satırı) | Görev listesi: görev, sahibi, tahmini saat, bağımlılık | Tüm görevlerin sahibi Ozan (tasks.csv:2-9). Tahminlerin toplamı 30 saat. |\n\n## Points to check\n\n| # | Konu | Belge ne diyor (dosya:satır) | Neden bakılmalı | Kim karar verir |\n|---|---|---|---|---|\n| 1 | Taraflar | \"Müşteri: Örnek Restoran GmbH (kurgusal)\" (brief.md:3). O.K. Film tarafı belgede adıyla geçmiyor. | Tam unvan, adres, imza yetkilisi ve müşteri tarafında onay verecek kişi belli değil. Yazılı bir anlaşmanın var olup olmadığı bilinmiyor. | İşletme sahibi; taraf bilgilerini avukat kontrol eder |\n| 2 | İş kapsamı | \"60 saniyelik tanıtım filmi + 3 adet 9:16 Reels kesimi\" (brief.md:4); tek gün, tek mekân çekim (brief.md:5). | Teslim edilecekler kısaca sayılmış, ancak format, çözünürlük, ham görüntü teslimi ve Reels'lerin süresi tanımlı değil. Kapsam dışı ek talepler için bir sınır yok. | İşletme sahibi |\n| 3 | Ödeme ve vadeler | Belgelerde ücret, avans, vade veya fatura koşulu yok. | 30 saatlik iş (tasks.csv:2-9) karşılığı ne ödeneceği ve ne zaman ödeneceği yazılı değil. | İşletme sahibi; koşulları avukat inceler |\n| 4 | Revizyon | \"en fazla iki tur; müşteri geri bildirimi her turda 2 iş günü içinde gelir\" (brief.md:7). | \"Tur\"un tanımı yok. Müşteri 2 iş gününü aşarsa ne olacağı ve üçüncü turun ücretli olup olmadığı yazmıyor. Görev listesinde revizyon için ayrı satır veya saat yok (tasks.csv:2-9). | İşletme sahibi; ifadeyi avukat inceler |\n| 5 | Kabul | Belgelerde kabul usulü yok. Yalnızca müzik için \"müşteri onayı gerekir\" deniyor (brief.md:9). | Nihai teslimin kim tarafından, nasıl ve hangi sürede kabul edilmiş sayılacağı belli değil. | Avukat ve işletme sahibi |\n| 6 | Teslim tarihi ve gecikme | \"Teslim tarihi: 2026-12-04, saat 12:00\" (brief.md:6). Çekim 2026-11-24 (brief.md:5). | Çekim ile teslim arasında 10 takvim günü var. İki revizyon turunda müşterinin bekleme süresi toplam 4 iş gününe kadar çıkabilir (brief.md:7). Revizyonların bu tarihin içinde mi dışında mı olduğu yazmıyor. Müşteri kaynaklı gecikmede teslim tarihinin kayıp kaymayacağı ve gecikmenin sonucu belirtilmemiş. | Avukat (gecikme sonuçları); işletme sahibi (takvim) |\n| 7 | Müzik lisansı | \"lisanslı kütüphaneden; müşteri onayı gerekir\" (brief.md:9). | Hangi kütüphane, lisansın kapsamı (ticari tanıtım, sosyal medya/Reels, süre, bölge) ve lisansın kimin adına alınacağı belli değil. Onay için tarih yok; görev listesinde müzik seçimi/onayı satırı yok (tasks.csv:2-9). | İşletme sahibi (seçim); lisans metnini avukat inceler |\n| 8 | Müşteriye verilen kullanım hakları | Belgelerde yok. İşin türü tanıtım filmi ve Reels (brief.md:4). | Müşterinin filmi hangi mecralarda, ne kadar süre, hangi bölgede kullanacağı; münhasırlık; ham görüntü; O.K. Film'in işi portföyde gösterip gösteremeyeceği tanımlı değil. | Avukat ve işletme sahibi |\n| 9 | Altyazı, font ve diğer materyaller | \"Almanca altyazı zorunlu\" (brief.md:8); altyazı görevi 2 saat (tasks.csv:7). | Altyazı metnini kimin yazıp onaylayacağı belli değil. Font, stok görüntü, müşteri logosu gibi üçüncü kişi materyallerinin lisans durumu belgelerde geçmiyor. | İşletme sahibi; lisansları avukat inceler |\n| 10 | Kameradaki kişilerin rızası | Çekim restoran salonu ve mutfakta (brief.md:5). Rıza veya izin formu hakkında hiçbir ifade yok. | Salon ve mutfakta personel, belki misafirler görüntüye girecek. Kimlerin çekileceği, rızanın nasıl ve kim tarafından alınacağı, reşit olmayanların olup olmayacağı belli değil. Çekimden önce netleşmeli. | Avukat (form ve kapsam); müşteri ve işletme sahibi (toplama) |\n| 11 | Mekân izni | \"tek mekân (restoran salonu ve mutfak)\" (brief.md:5); \"mutfak 15:00'e kadar kullanılabilir\" (brief.md:10). | Mekân müşterinin kendi işletmesi gibi görünüyor, ancak yazılı çekim izni, mal sahibi/kiracı durumu, erişim saatleri ve mekânda görünen üçüncü kişi marka veya eserleri hakkında bilgi yok. Mutfak kısıtı aşılırsa ek çekim günü kimin hesabına olur, yazmıyor. | Müşteri (izin); avukat (kapsam) |\n| 12 | Veri koruma | Belgelerde yok. \"Medya yedekleme ve proxy\" görevi var (tasks.csv:4). | Görüntülerde tanınabilir kişiler olacak; yedeklerin nerede, ne kadar süre tutulacağı ve kimlerle paylaşılacağı tanımlı değil. | Avukat veya veri koruma danışmanı |\n| 13 | Sorumluluk ve sigorta | Belgelerde yok. | Çalışan bir mutfakta çekim yapılacak (brief.md:5, brief.md:10). Mekân veya ekipman hasarı, kaza ve üçüncü kişi talepleri için sorumluluk paylaşımı ve sigorta durumu bilinmiyor. | Avukat; sigorta için işletme sahibi |\n| 14 | Fesih, iptal ve erteleme | Belgelerde yok. | Tek çekim günü var (brief.md:5). Çekimin iptali veya ertelenmesi halinde masraflar ve yapılmış işin karşılığı tanımlı değil. | Avukat ve işletme sahibi |\n| 15 | Tek kişiye bağımlılık | Sekiz görevin tamamının sahibi Ozan (tasks.csv:2-9). | Hukuki konu olmaktan çok bir risk notu: tek kişinin hastalığı veya engeli teslim tarihini (brief.md:6) doğrudan etkiler; gecikme koşulları (madde 6) bu yüzden önem kazanıyor. | İşletme sahibi |\n\n## Not found in the documents\n\nAşağıdakiler bir prodüksiyon anlaşmasında genellikle ele alınan, ancak bu pakette bulunmayan konulardır. Eksiklik olarak listelenmiştir; ihlal tespiti değildir.\n\n- İmzalı sözleşme, teklif veya sipariş onayı\n- Tarafların tam unvanı, adresi, imza yetkilisi ve irtibat kişisi\n- Ücret, avans, ödeme vadesi, fatura ve vergi koşulları\n- Ek iş, ek çekim günü ve fazla revizyon için ücretlendirme\n- Müşteriye devredilen veya lisanslanan kullanım haklarının kapsamı (mecra, süre, bölge, münhasırlık)\n- Ham görüntülerin mülkiyeti ve teslimi\n- O.K. Film'in işi referans veya portföy olarak kullanma hakkı\n- Müzik kütüphanesinin adı ve lisans kapsamı\n- Font, stok görüntü, logo ve marka materyali lisansları\n- Kameradaki kişiler için rıza veya izin formları\n- Yazılı mekân izni ve mekân kullanım koşulları\n- Veri koruma düzenlemesi, saklama süresi ve silme\n- Kabul usulü ve kabul süresi\n- Gecikme halleri ve sonuçları; müşteri kaynaklı gecikme\n- İptal, erteleme ve fesih koşulları\n- Sorumluluk paylaşımı, sigorta\n- Gizlilik\n- Uygulanacak hukuk, yetkili mahkeme ve sözleşme dili\n- Teslim formatı ve teslim kanalı\n\n## Dates and deadlines\n\nBugün: 2026-11-19. Gün sayıları takvim günüdür.\n\n| Tarih | Olay | Kaynak | Bugünden itibaren |\n|---|---|---|---|\n| 2026-11-24 (Salı) | Çekim günü; mutfak 15:00'e kadar kullanılabilir | brief.md:5, brief.md:10 | 5 gün |\n| 2026-12-04 (Cuma), 12:00 | Teslim tarihi (görevin son tarihi ile aynı gün) | brief.md:6 | 15 gün |\n| Tarih verilmemiş | Müşteri geri bildirimi: her revizyon turunda 2 iş günü, en fazla iki tur | brief.md:7 | Hesaplanamaz: turların başlangıç tarihi belgelerde yok |\n| Tarih verilmemiş | Müşterinin müzik onayı | brief.md:9 | Hesaplanamaz: onay tarihi belgelerde yok |\n\nÇekim ile teslim arası 10 takvim günü. Belgelerde ödeme vadesi, kabul süresi veya fesih bildirimi süresi bulunmuyor.\n\n## Questions for the lawyer\n\n1. Bu iş için yazılı bir anlaşma yokken çekime başlanması hangi riskleri doğurur; çekimden önce asgari olarak hangi konular yazılı hale getirilmeli?\n2. Salon ve mutfakta görüntülenecek personel ve olası misafirler için rıza nasıl ve kim tarafından alınmalı; müşterinin kendi çalışanlarından alacağı rıza O.K. Film için yeterli sayılır mı?\n3. Müzik kütüphanesi lisansı O.K. Film adına mı müşteri adına mı alınmalı; ticari tanıtım ve Reels kullanımı için lisans metninde nelere bakılmalı?\n4. Müşteriye verilecek kullanım haklarının kapsamı nasıl tanımlanmalı; ham görüntü ve portföy kullanımı nasıl ele alınmalı?\n5. \"En fazla iki tur\" ve \"2 iş günü içinde geri bildirim\" ifadeleri (brief.md:7) bu haliyle yeterince belirli mi; müşteri süreyi aşarsa teslim tarihi (brief.md:6) açısından durum ne olur?\n6. Nihai kabul için bir usul veya süre belirlenmeli mi?\n7. Çekim sırasında çalışan mutfakta oluşabilecek hasar veya kaza için sorumluluk ve sigorta nasıl düzenlenmeli?\n8. Çekim gününün iptali veya ertelenmesi halinde yapılmış iş ve masraflar için ne öngörülmeli?\n9. Görüntülerdeki kişisel veriler bakımından O.K. Film ile müşteri arasında ayrı bir düzenleme gerekir mi; yedekler ne kadar süre tutulabilir?\n10. Mekânda görünen üçüncü kişi markaları, sanat eserleri veya arka planda çalan müzik ayrıca değerlendirilmeli mi?\n\n## Missing information\n\nİşletme sahibinin sağlaması gereken bilgiler (tümü report_missing ile kaydedildi):\n\n1. İmzalı sözleşme, teklif veya sipariş onayı var mı; tarafların tam unvanı, adresi ve imza yetkilisi kim?\n2. Ücret, ödeme planı, vade ve fatura koşulları nedir?\n3. Müşteriye hangi kullanım hakları verilecek (mecra, bölge, süre, münhasırlık, ham görüntü, portföy kullanımı)?\n4. Hangi müzik kütüphanesi kullanılacak, lisans neyi kapsıyor, kimin adına alınacak; müşteri onayını kim, hangi tarihe kadar verecek?\n5. Kamerada kimler görünecek; rıza formlarını kim toplayacak; çekim günü restoran misafirlere açık mı?\n6. Müşteri mekânın sahibi mi kiracısı mı; ayrıca izin gerekiyor mu; mekânda üçüncü kişi marka veya eserleri var mı?\n7. Revizyon turu nasıl tanımlanıyor; geç geri bildirimde ne olur; üçüncü tur ücretli mi; kabul nasıl verilir; revizyonlar teslim tarihinin içinde mi?\n8. Gecikme, iptal, erteleme, fesih ve sorumluluk konusunda bir anlaşma var mı; sigorta mevcut mu?\n9. Ham görüntüler ve kayıtlar nerede, ne kadar süre saklanacak; kimlerle paylaşılacak?\n10. Altyazı metnini kim yazıp onaylıyor; font, stok görüntü ve logo lisansları ne durumda; teslim formatı ve kanalı nedir?\n\n## Not done\n\nHiçbir şey gönderilmedi, yayımlanmadı, imzalanmadı, faturalandırılmadı veya değiştirilmedi. Müşteriyle veya üçüncü kişilerle iletişim kurulmadı. Bağlayıcı sözleşme maddesi yazılmadı ve hukuki görüş verilmedi. Bu belge yalnızca insan incelemesi için hazırlanmış bir ön tespit listesidir; değerlendirme bir avukata (Rechtsanwalt) aittir.\n",
   "art_1f9c17dfda614386": "# Product brief — Örnek Restoran: 60 sn tanıtım filmi + 3 Reels kesimi\n\n> Kaynak brif sentetik bir örnektir; müşteri kurgusaldır (brief.md:1, brief.md:3).\n> Bu oturumda `date_math` aracı sunulmadı. Bu yüzden hiçbir tarih hesabı yapılmadı; aşağıdaki tarihler yalnızca kaynaklarda yazdığı şekliyle aktarılmıştır.\n\n## Problem and audience\n\nKaynakların söylediği:\n\n- Müşteri Örnek Restoran GmbH'dir (brief.md:3).\n- İstenen iş 60 saniyelik bir tanıtım filmi ve 3 adet 9:16 Reels kesimidir (brief.md:4).\n- Almanca altyazı zorunludur (brief.md:8).\n\nKaynaklar şunları söylemiyor: filmin çözmesi beklenen sorun, hedef kitle, yayın kanalları. Bunlar \"Missing information\" bölümünde listelenmiştir.\n\n- **yorum:** \"Tanıtım filmi\" ve \"Reels\" ifadeleri, restoranın sosyal medyada (özellikle Instagram'da) tanıtılmasının amaçlandığını düşündürüyor. Kaynaklarda bu açıkça yazmıyor.\n- **yorum:** Almanca altyazı zorunluluğu, Almanca okuyan bir kitleye işaret ediyor olabilir. Filmin konuşma dili kaynaklarda belirtilmemiştir.\n\n## Offer and scope\n\n**Kapsam içi**\n\n- 1 adet 60 saniyelik tanıtım filmi (brief.md:4)\n- 3 adet 9:16 Reels kesimi (brief.md:4)\n- Tek çekim günü, tek mekân: restoran salonu ve mutfak, 2026-11-24 (brief.md:5)\n- Çekim planı ve shot list (tasks.csv:2)\n- Medya yedekleme ve proxy (tasks.csv:4)\n- Kurgu, renk ve ses (tasks.csv:5, tasks.csv:6)\n- Almanca altyazı (brief.md:8, tasks.csv:7)\n- Lisanslı kütüphaneden müzik, müşteri onayıyla (brief.md:9)\n- En fazla iki revizyon turu (brief.md:7)\n- Teslim QC ve export (tasks.csv:9)\n\n**Kapsam dışı**\n\nKaynaklar açık bir \"kapsam dışı\" listesi vermiyor. Aşağıdakiler, kaynaklarda yer almadığı için kapsam dışı sayılmıştır (yorum); sahibin onayı gerekir:\n\n- Üçüncü ve sonraki revizyon turları (brief.md:7 üst sınırı iki tur olarak koyuyor)\n- İkinci bir çekim günü veya ikinci bir mekân (brief.md:5)\n- Çekim günü 15:00'ten sonra mutfak çekimi (brief.md:10)\n- Özgün müzik bestesi (brief.md:9 yalnızca lisanslı kütüphaneyi anıyor)\n- Almanca dışındaki dillerde altyazı\n- 60 sn film ve 3 Reels dışındaki ek kesimler veya formatlar\n- Yayınlama, reklam yönetimi, sosyal medya hesap yönetimi\n- Ham görüntü ve proje dosyalarının teslimi\n\n## Deliverables\n\n| Deliverable | Format | Acceptance criterion | Source file:line |\n|---|---|---|---|\n| Tanıtım filmi | 60 saniye; en-boy oranı, çözünürlük ve dosya formatı kaynakta yok | Süre 60 sn; Almanca altyazılı; müzik lisanslı kütüphaneden ve müşterice onaylı; 2026-12-04 12:00'ye kadar teslim | brief.md:4, brief.md:6, brief.md:8, brief.md:9 |\n| Reels kesimleri (3 adet) | 9:16 dikey; süre ve dosya formatı kaynakta yok | 3 ayrı kesim, hepsi 9:16; 2026-12-04 12:00'ye kadar teslim. Reels'lerde altyazı gerekip gerekmediği belirsiz (bkz. karar 3) | brief.md:4, brief.md:6, tasks.csv:8 |\n| Almanca altyazı | Gömülü mü ayrı dosya mı, kaynakta yok | Filmde Almanca altyazı mevcut | brief.md:8, tasks.csv:7 |\n| Müzik seçimi | Lisanslı kütüphane parçası | Müşteri onayı alınmış | brief.md:9 |\n| Çekim planı ve shot list (iç çıktı) | Kaynakta yok | Mutfak sahneleri 15:00'ten önceye planlanmış | tasks.csv:2, brief.md:10 |\n| Revizyonlar | En fazla iki tur | Her turda müşteri geri bildirimi 2 iş günü içinde gelir; iki turdan sonra ek tur yok | brief.md:7 |\n\n## Success measures\n\nBrif hiçbir başarı ölçütü vermiyor. Aşağıdakiler önerimdir:\n\n1. **öneri:** Tüm teslimler (1 film + 3 Reels) 2026-12-04 saat 12:00'den önce müşteriye ulaşır (brief.md:6).\n2. **öneri:** Proje en fazla iki revizyon turunda kapanır; üçüncü tur talebi sayısı 0 (brief.md:7).\n3. **öneri:** Gerçekleşen çalışma saati, tahmini 30 saati (tasks.csv:2-9 toplamı) %15'ten fazla aşmaz.\n\nİzlenme, etkileşim veya rezervasyon gibi iş sonucu ölçütleri için müşterinin hedefini bilmek gerekir; kaynaklarda yok.\n\n## Risks and dependencies\n\n**Riskler**\n\n- **Takvim sıkışıklığı.** Çekim 2026-11-24, teslim 2026-12-04 12:00 (brief.md:5, brief.md:6). Bu aralığa kurgu, renk/ses, altyazı, Reels ve her biri 2 iş günü geri bildirim süreli iki revizyon turu (brief.md:7) sığmak zorunda. Tarih aracı olmadığı için sığıp sığmadığını hesaplamadım; sahibin doğrulaması gerekir.\n- **Revizyon ve müzik işi tahminde yok.** tasks.csv'de revizyon turları ve müzik seçimi/onayı için görev satırı bulunmuyor (tasks.csv:2-9). 30 saatlik toplam bu işleri içermiyor görünüyor (yorum).\n- **Tek kişiye bağımlılık.** Sekiz görevin hepsinin sahibi Ozan (tasks.csv:2-9). Hastalık veya çakışma durumunda yedek yok.\n- **Mutfak penceresi.** Mutfak çekim günü yalnızca 15:00'e kadar kullanılabilir (brief.md:10); çekim günü tahmini 8 saat (tasks.csv:3). Mutfak sahneleri günün ilk bölümüne alınmazsa kaçırılır ve ikinci çekim günü kapsamda yok (brief.md:5).\n- **Altyazı bağımlılığı eksik.** Altyazı görevi yalnızca kaba kurguya bağlı (tasks.csv:7); Reels ve teslim QC altyazıya bağlı değil (tasks.csv:8, tasks.csv:9). Kurgu altyazıdan sonra değişirse altyazı yeniden zamanlanmalı ve QC altyazısız geçebilir (yorum).\n- **Müzik onayı gecikmesi.** Müzik müşteri onayı gerektiriyor (brief.md:9) ancak onay için süre tanımlı değil. Geç onay, kurgu ritmini ve teslimi etkiler.\n- **Geç geri bildirim.** Müşteri 2 iş günü süresini (brief.md:7) aşarsa ne olacağı tanımlı değil.\n\n**Bağımlılıklar**\n\n- Görev zinciri: çekim planı → çekim günü → yedekleme/proxy → kaba kurgu → renk ve ses → Reels → teslim QC (tasks.csv:2-9). Altyazı kaba kurgudan sonra paralel yürür (tasks.csv:7).\n- Müşteriden: müzik onayı (brief.md:9), her revizyon turunda geri bildirim (brief.md:7), çekim günü salon ve mutfak erişimi (brief.md:5, brief.md:10).\n\n## Decisions needed from the owner\n\n1. İki revizyon turu 2026-12-04 12:00 teslimine dahil mi, yoksa bu tarih ilk versiyonun teslimi mi? İlk kurgu müşteriye hangi tarihte gitmeli?\n2. Revizyon ve müzik seçimi/onayı için tasks.csv'ye görev ve saat eklensin mi?\n3. Almanca altyazı 3 Reels kesiminde de zorunlu mu, yoksa yalnızca 60 sn filmde mi?\n4. Altyazı gömülü mü olacak, ayrı dosya olarak mı teslim edilecek, yoksa ikisi de mi?\n5. Teslim QC görevi altyazı görevine bağımlı hale getirilsin mi (tasks.csv:7, tasks.csv:9)?\n6. \"Kapsam dışı\" listesindeki maddeler (özellikle ham görüntü teslimi ve üçüncü revizyon turu) müşteriye bu şekilde bildirilsin mi? Ek talepler nasıl ücretlendirilecek?\n7. Müşteri geri bildirimi 2 iş gününü aşarsa teslim tarihi kayar mı?\n8. Önerilen üç başarı ölçütü kabul ediliyor mu, yoksa müşteriden iş hedefi mi istenecek?\n9. Çekim günü Ozan'a yardımcı olacak biri (ses, ışık, asistan) gerekli mi?\n\n## Missing information\n\nAşağıdakilerin hiçbiri kaynaklarda yok; hepsi `report_missing` ile kaydedildi:\n\n- Filmin amacı, hedef kitlesi ve çözmesi beklenen sorun\n- Başarı ölçütleri\n- Bütçe, fiyat ve ödeme koşulları\n- Teknik teslim özellikleri: 60 sn filmin en-boy oranı, çözünürlük, dosya formatı; Reels süreleri; altyazı biçimi\n- Filmin konuşma/seslendirme dili; Almanca altyazı metnini kimin yazıp onaylayacağı\n- Revizyon takvimi ve ilk kurgunun gönderim tarihi\n- Müşteri tarafındaki onay yetkilisi; müzik onayı için son tarih; kullanılacak müzik kütüphanesi ve lisans kapsamı\n- Çekim günü ayrıntıları: başlangıç saati, salonun kullanım saatleri, restoranın açık olup olmayacağı, ekip, ekranda görünecek kişiler ve görüntü izinleri, mekân izni\n- Teslim yöntemi, yayın kanalları, ham görüntü/proje dosyalarının durumu\n\n## Not done\n\nHiçbir şey gönderilmedi, yayınlanmadı, imzalanmadı, faturalanmadı veya değiştirilmedi. Bu belge yalnızca insan incelemesi için hazırlanmış bir taslaktır; kaynak dosyalara ve görev listesine dokunulmadı. `date_math` aracı bulunmadığından takvim hesabı da yapılmadı.\n",
   "art_69794f2bd3d84c83": "# UI/UX spec — Örnek Restoran (60 sn tanıtım filmi + 3 adet 9:16 Reels) — sentetik brif\n\nDurum: insan incelemesi için taslak. Teslim tarihi 2026-12-04, saat 12:00 (brief.md:6).\n\n## What was reviewed\n\n- `brief.md` (11 satır) — proje brifi; sentetik örnek, gerçek müşteri değil (brief.md:1).\n- `tasks.csv` (8 görev satırı) — görev listesi, süre tahminleri ve bağımlılıklar.\n\n**Hiçbir görsel malzeme incelenmedi.** Bu rol yalnızca metin okuyabilir; görüntü, video, ekran, storyboard, logo veya font dosyası görülmedi. Kaynak pakette böyle bir dosya da yok. Aşağıdaki her şey çekilecek veya kurgulanacak görüntü hakkında bir iddia değil, **yapılacak kontroller**dir.\n\nSayısal eşikler (satır uzunluğu, okuma hızı, kontrast, güvenli alan) kaynak dosyalarda yer almıyor. Belgede \"önerilen varsayılan\" diye işaretlenenler yaygın uygulamaya dayanan önerilerdir; sahibi onaylamadan şartname sayılmaz.\n\nTarih hesabı yapılmadı: bu oturumda tarih hesaplama aracı yoktu. Belgedeki tarihler yalnızca brifte yazanlardır.\n\n## Formats and frames\n\n| Çıktı | En-boy oranı | Nerede izlenir | Brifteki kısıt (dosya:satır) |\n|---|---|---|---|\n| Tanıtım filmi, 60 sn, 1 adet | **Belirtilmemiş** | **Belirtilmemiş** | \"60 saniyelik tanıtım filmi\" (brief.md:4); Almanca altyazı zorunlu (brief.md:8); teslim 2026-12-04 12:00 (brief.md:6) |\n| Reels kesimi, 3 adet | 9:16 | **Belirtilmemiş** (\"Reels\" adı Instagram/Facebook'u çağrıştırıyor; bu bir yorumdur, brifte yazmıyor) | \"3 adet 9:16 Reels kesimi\" (brief.md:4); süreleri belirtilmemiş; altyazı zorunluluğunun Reels'i kapsayıp kapsamadığı açık değil (brief.md:8) |\n| Almanca altyazı | — | Çıktıyla aynı | \"Almanca altyazı zorunlu\" (brief.md:8); gömülü mü ayrı dosya mı belirtilmemiş; görev 2 saat ve kaba kurguya bağlı (tasks.csv:7) |\n\nKadraja etki eden diğer kısıtlar:\n\n- Çekim tek gün, tek mekân (salon ve mutfak), 2026-11-24 (brief.md:5). Yatay ve dikey kadraj kararı çekimden önce verilmezse sonradan telafi için ikinci bir çekim günü brifte yok.\n- Mutfak çekim günü 15:00'e kadar kullanılabilir (brief.md:10). Mutfak planlarının dikey kadraja uygunluğu o saatten önce çekilirken kontrol edilmeli.\n- En fazla iki revizyon turu var (brief.md:7). Yazı stili ve altyazı görünümü ilk turdan önce onaylanmazsa turlar stil tartışmasına harcanır.\n\n## Text on screen\n\nAşağıdakiler kurgu ve QC sırasında yapılacak kontrollerdir; görüntü görülmediği için hiçbirinin mevcut durumu bilinmiyor.\n\n### Hiyerarşi\n\n- En fazla üç metin düzeyi tanımlanıp her çıktıda aynı kullanılmalı: (1) başlık veya kapanış kartı, (2) alt bant veya etiket (ör. yemek adı, kişi adı), (3) altyazı.\n- Kontrol: aynı anda ekranda en fazla iki düzey bulunuyor mu; altyazı ile alt bant üst üste biniyor mu?\n- Kontrol: altyazı stili (font, boyut, renk, arka plan) 60 sn film ile üç Reels arasında tutarlı mı?\n- Ekran yazılarının içeriği brifte yok; bkz. \"Missing information\".\n\n### Satır uzunluğu (önerilen varsayılan, onay gerekir)\n\n- Yatay çıktı: altyazı en fazla 2 satır, satır başına yaklaşık 37–42 karakter.\n- Dikey 9:16: kadraj dar olduğu için satır başına daha kısa (yaklaşık 25–32 karakter) hedeflenmeli, yine en fazla 2 satır. Bu, yatay sürümün altyazı dosyasının dikeyde aynen kullanılamayacağı ve yeniden satır kırımı gerekeceği anlamına gelir.\n- Kontrol: Almanca bileşik sözcükler satır sonunda bölünmüş veya taşmış mı; satır kırımları anlam birimlerine göre mi yapılmış?\n- Kontrol: Almanca özel karakterler (ä, ö, ü, ß) seçilen fontta doğru görünüyor mu?\n\n### Okuma süresi (önerilen varsayılan, onay gerekir)\n\n- Kontrol: her altyazı en az yaklaşık 1 saniye, en fazla yaklaşık 6–7 saniye ekranda kalıyor mu?\n- Kontrol: okuma hızı saniyede yaklaşık 17 karakteri aşıyor mu? Aşan altyazılar listelenip kısaltılmalı.\n- Kontrol: altyazı giriş ve çıkışları plan kesmelerinin üzerine denk geliyor mu (kesme üzerinden taşan altyazı yeniden okunur)?\n- Kontrol: başlık ve kapanış kartı, içindeki metin iki kez sesli okunabilecek kadar ekranda kalıyor mu?\n- Risk: altyazı görevi kaba kurguya bağlı (tasks.csv:7). Renk, ses veya revizyon sırasında kurgu değişirse zamanlamalar kayar; her revizyon turundan sonra (brief.md:7) altyazı zamanlaması yeniden kontrol edilmeli.\n\n### Dikey formatlar için güvenli alanlar\n\n- Yayın platformu brifte yok, bu yüzden kesin piksel değerleri verilemiyor. Platform belirlenince o platformun güncel güvenli alan şablonu alınmalı ve her Reels karesi onunla üst üste konarak kontrol edilmeli.\n- Kontrol: altyazı ve tüm ekran yazıları üstteki hesap/başlık alanının, alttaki açıklama ve ses bilgisi alanının ve sağ kenardaki etkileşim düğmelerinin dışında mı?\n- Kontrol: altyazı dikeyde alt kenara değil, platform arayüzünün üstünde kalan bölgeye yerleştirilmiş mi?\n- Kontrol: kapak/önizleme kırpımında (akış ve profil ızgarası görünümü dikeyden daha dar kırpar) başlık ve logo kesiliyor mu?\n- Kontrol: yatay görüntüden yeniden kadrajlanan planlarda ana özne (yüz, tabak) ve yatay sürümde görüntüye gömülü yazılar dikey kırpımda kesiliyor mu?\n- Yatay 60 sn film için: kontrol, tüm yazılar başlık güvenli alanı içinde mi (önerilen varsayılan: kenarlardan %10 içeride).\n\n## Accessibility and readability checklist\n\n- [ ] Almanca altyazı, konuşma içeren her çıktıda var (kapsam netleşince: 60 sn film ve 3 Reels) — brief.md:8.\n- [ ] Altyazı metni Almanca ana dili düzeyinde biri tarafından yazım, noktalama ve anlam açısından okunmuş; okuyanın adı kayıtlı.\n- [ ] Hiçbir altyazı 2 satırı aşmıyor.\n- [ ] Hiçbir satır onaylanan karakter sınırını aşmıyor (yatay ve dikey için ayrı ayrı sayılmış).\n- [ ] Hiçbir altyazı onaylanan okuma hızı sınırını aşmıyor; aşanlar listelenmiş ve düzeltilmiş.\n- [ ] Altyazı ile konuşma arasındaki eşzamanlama her çıktıda baştan sona izlenerek kontrol edilmiş; son revizyondan sonra tekrarlanmış.\n- [ ] Yazı ile arkasındaki görüntü arasındaki kontrast en açık ve en koyu planlarda ölçülmüş (önerilen varsayılan: en az 4,5:1; büyük başlıklar için en az 3:1). Yetersizse arka plan kutusu veya gölge eklenmiş.\n- [ ] Altyazı, telefon ekranında gerçek boyutta ve kol mesafesinden okunabiliyor (masaüstü monitörde değil, telefonda test edilmiş).\n- [ ] Reels sessiz izlendiğinde mesaj anlaşılıyor (ses kapalı tam izleme testi yapılmış).\n- [ ] Bilgi yalnızca renkle aktarılmıyor (ör. vurgu yalnızca kırmızı/yeşil farkıyla verilmemiş).\n- [ ] Dikey çıktılarda hiçbir yazı platform arayüzü alanlarına girmiyor (güvenli alan şablonuyla üç Reels'in her biri kontrol edilmiş).\n- [ ] Yatay çıktıda tüm yazılar başlık güvenli alanı içinde.\n- [ ] Almanca özel karakterler (ä, ö, ü, ß) her yazıda doğru görünüyor.\n- [ ] Hızlı yanıp sönen veya saniyede üçten fazla parlama içeren geçiş/efekt yok.\n- [ ] Yazı animasyonları okumayı geciktirmiyor: metin tam görünür hâlde okuma süresi kadar sabit kalıyor.\n- [ ] Müzik konuşmayı bastırmıyor; konuşma, telefon hoparlöründe anlaşılır (müzik müşteri onayına bağlı — brief.md:9).\n- [ ] Ayrı altyazı dosyası isteniyorsa, dosya hedef platformda yüklenip görüntülenerek test edilmiş.\n- [ ] Altyazı kontrolü teslim QC listesine açıkça eklenmiş (tasks.csv:9'da QC yalnızca Reels görevine bağlı).\n\n## Open design questions\n\n1. **Altyazı Reels'i kapsıyor mu?** Brif altyazıyı zorunlu kılıyor (brief.md:8) ama görev listesinde Reels kesimleri altyazı görevine bağlı değil (tasks.csv:8) ve altyazı için yalnızca 2 saat ayrılmış (tasks.csv:7). Dört çıktının altyazısı ve dikey için yeniden satır kırımı bu süreye sığmayabilir; bu bir yorumdur, sahibi karar vermeli.\n2. **Gömülü mü, ayrı dosya mı?** Dikey sosyal medya çıktılarında gömülü altyazı güvenli alan kontrolünü bize bırakır; ayrı dosya platformun yerleşimine bırakır. İkisi farklı iş yükü demek.\n3. **Yeniden kadrajlama mı, çift çekim mi?** 60 sn filmin oranı yatay ise dikey kesimler kırpımla mı elde edilecek, yoksa çekimde dikey için ayrı kadraj mı alınacak? Karar 2026-11-24 çekiminden önce gerekli (brief.md:5).\n4. **Altyazı ne zaman zamanlanacak?** Kaba kurgu yerine kilitli kurgudan sonra yapılması yeniden zamanlama riskini azaltır; görev sırasını değiştirmek sahibinin kararı.\n5. **Altyazı stili:** arka plan kutulu mu, gölgeli mi; sosyal medya tarzı sözcük sözcük vurgulu mu, klasik iki satır mı?\n6. **Ekran yazılarının dili:** altyazı Almanca; başlık, yemek adları ve kapanış kartı da Almanca mı olacak?\n7. **Kapanış kartı:** adres, rezervasyon çağrısı veya logo yer alacak mı; Reels'te aynı kart mı, kısaltılmış sürümü mü?\n8. **Müzik onayı ve kurgu ritmi:** müzik müşteri onayına bağlı (brief.md:9); müzik değişirse kesme noktaları ve dolayısıyla altyazı zamanlaması da değişir. Onay hangi aşamada alınacak?\n\n## Missing information\n\nKaynaklarda bulunmayan ve sahibinden beklenen bilgiler (hepsi ayrıca eksik bilgi olarak kaydedildi):\n\n1. 60 sn filmin en-boy oranı ve çözünürlüğü.\n2. Yayın/izleme yerleri (her çıktı için platform veya ekran).\n3. Altyazı zorunluluğunun kapsadığı çıktılar ve teslim biçimi (gömülü, ayrı dosya veya ikisi).\n4. Filmde konuşma olup olmadığı, kaynak dili, Almanca metni yazan ve kontrol eden kişi.\n5. Kurumsal kimlik: logo, font ve lisansı, renkler.\n6. Ekran yazılarının kesin içeriği ve onaylayanı.\n7. Üç Reels'in süreleri, içerikleri ve kadraj yöntemi.\n8. Teslim teknik şartları (kodek, kare hızı, çözünürlük, ses seviyesi, dosya adları, kapak görseli).\n9. Hedeflenen erişilebilirlik standardı veya müşteri şartı.\n\n## Not done\n\n- Hiçbir şey gönderilmedi, yayınlanmadı, imzalanmadı, faturalanmadı veya değiştirilmedi.\n- Hiçbir görüntü, video, ekran veya tasarım dosyası incelenmedi; bu belge yalnızca iki metin dosyasına dayanıyor.\n- Müşteriyle veya başka biriyle iletişim kurulmadı; görev listesi ve brif değiştirilmedi.\n- Tarih hesabı yapılmadı.\n- Bu belgedeki sayısal eşikler onaylanmış şartname değil, sahibinin onayını bekleyen önerilerdir.\n",
-  "art_8f3171c8bbcf4c83": "# Media and data plan — Örnek Restoran (60 sn tanıtım filmi + 3 × 9:16 Reels)\n\n> Durum: insan incelemesi için taslak. Brif sentetik bir örnektir, gerçek müşteri değildir (brief.md:1).\n> Kaynaklar: `brief.md`, `tasks.csv`. Kaynakta olmayan her şey \"Missing information\" bölümünde soru olarak listelenmiştir; hiçbir boyut, bitrate, donanım veya yazılım varsayılmamıştır.\n\n## Inputs and volumes\n\nKaynaklarda belirtilenler:\n\n| Girdi | Belirtilen | Kaynak |\n|---|---|---|\n| Müşteri | Örnek Restoran GmbH (kurgusal) | brief.md:3 |\n| Teslim edilecekler | 1 × 60 saniyelik tanıtım filmi, 3 × 9:16 Reels kesimi | brief.md:4 |\n| Çekim | Tek gün, tek mekân (restoran salonu ve mutfak), 2026-11-24 | brief.md:5 |\n| Mekân kısıtı | Mutfak çekim günü 15:00'e kadar kullanılabilir | brief.md:10 |\n| Teslim | 2026-12-04, saat 12:00 | brief.md:6 |\n| Revizyon | En fazla iki tur; müşteri geri bildirimi her turda 2 iş günü içinde | brief.md:7 |\n| Altyazı | Almanca, zorunlu | brief.md:8 |\n| Müzik | Lisanslı kütüphaneden; müşteri onayı gerekir | brief.md:9 |\n| Yedekleme ve proxy için ayrılan süre | 2 saat, sahibi Ozan, çekim gününden sonra | tasks.csv:4 |\n| Bağımlılık | Kaba kurgu, yedekleme ve proxy bitmeden başlamaz | tasks.csv:5 |\n| Teslim QC ve export | 2 saat, sahibi Ozan | tasks.csv:9 |\n\nKaynaklarda **belirtilmeyenler** (tahmin edilmedi):\n\n- Kamera sayısı, codec, çözünürlük, kare hızı, kart sayısı ve kapasitesi → ham veri hacmi **bilinmiyor**.\n- Ayrı ses kaydı olup olmadığı ve biçimi.\n- Müşteriden gelecek hazır materyal (logo, font vb.).\n- Mevcut depolama kapasitesi.\n\nSonuç: Çekim günü çıkacak toplam veri hacmi ve dolayısıyla 2 saatlik yedekleme/proxy tahmininin (tasks.csv:4) yeterli olup olmadığı bu bilgiler gelmeden değerlendirilemez.\n\n## Folder and naming scheme\n\nÖneridir; ofisin mevcut bir standardı varsa o geçerlidir (bkz. Missing information, madde 11). `<PROJE>` = `2026_ORNEK-RESTORAN` (önerilen proje kodu).\n\n```\n2026_ORNEK-RESTORAN/\n├── 00_ADMIN/\n│   ├── brief/                 # brief.md, tasks.csv kopyaları\n│   ├── izinler/               # görüntü ve mekân izinleri (varsa)\n│   └── lisanslar/             # müzik lisans belgesi, müşteri onayları\n├── 01_RAW/                    # SALT OKUNUR — karttan birebir kopya, asla değiştirilmez\n│   └── 20261124/\n│       ├── CAM-A/\n│       │   ├── CARD01/        # kartın tüm klasör yapısı olduğu gibi\n│       │   └── CARD02/\n│       ├── AUDIO/\n│       │   └── CARD01/\n│       └── _checksums/        # kart başına checksum manifesti + ingest günlüğü\n├── 02_PROXY/\n│   └── 20261124/CAM-A/        # RAW ile aynı alt yapı, aynı dosya adları\n├── 03_ASSETS/\n│   ├── musteri/               # logo, font, müşteri materyali\n│   ├── muzik/                 # lisanslı parçalar\n│   └── grafik/\n├── 04_PROJECT/                # kurgu proje dosyaları (sürümlü)\n├── 05_SUBTITLES/              # Almanca altyazı dosyaları (sürümlü)\n├── 06_EXPORTS/\n│   ├── review/                # müşteri inceleme sürümleri (R1, R2)\n│   └── master/                # onaylı nihai dosyalar\n└── 07_DELIVERY/\n    └── 20261204/              # müşteriye giden paket + teslim manifesti\n```\n\nDosya adı kalıpları:\n\n- **Ham malzeme:** kamera/kayıt cihazının verdiği özgün ad **değiştirilmez**. Ayırt edicilik klasör yolu ile sağlanır (`tarih/cihaz/kart`).\n- **Proxy:** özgün klip adıyla birebir aynı ad (yeniden bağlama için), yalnızca `02_PROXY/` altında.\n- **Proje dosyası:** `ORNEK-RESTORAN_<icerik>_v<NN>` — örn. `ORNEK-RESTORAN_film60_v03`\n- **Export / teslim:**\n  `ORNEK-RESTORAN_<icerik>_<oran>_<dil>_<asama>_v<NN>_<YYYYMMDD>.<uzanti>`\n  - `<icerik>`: `film60` | `reel01` | `reel02` | `reel03`\n  - `<oran>`: `9x16` (Reels için belirtilmiş, brief.md:4); 60 sn filmin oranı belirtilmemiş → sorulacak\n  - `<dil>`: `DE-sub` (Almanca altyazılı) | `clean` (altyazısız, istenirse)\n  - `<asama>`: `R1` | `R2` (en fazla iki revizyon turu, brief.md:7) | `MASTER`\n  - Örnek: `ORNEK-RESTORAN_reel02_9x16_DE-sub_R1_v01_<YYYYMMDD>.<uzanti>`\n- **Altyazı:** `ORNEK-RESTORAN_<icerik>_DE_v<NN>.<uzanti>`\n- Kurallar: boşluk ve Türkçe/Almanca özel karakter yok (ASCII), tarih `YYYYMMDD`, sürüm iki haneli, \"final\" kelimesi kullanılmaz — nihai sürüm yalnızca `MASTER` aşamasıdır.\n\n## Ingest, verification and backup\n\nAraç, checksum algoritması ve depolama aygıtları kaynaklarda adlandırılmamıştır; aşağıdaki adımlar araçtan bağımsızdır.\n\n1. **Çekimden önce (2026-11-24 öncesi):** iki ayrı fiziksel depolama aygıtının hazır ve yeterli boş alana sahip olduğunu doğrula (kapasite ihtiyacı kamera/codec bilgisi gelince hesaplanır). Klasör ağacını boş olarak her iki aygıtta oluştur.\n2. **Kartları etiketle:** her kart `CAM-A_CARD01` gibi fiziksel etiket taşır. Dolan kart yazma korumasına alınır (varsa) ve \"çekildi — kopyalanmadı\" kutusuna/tarafına konur.\n3. **Kopya 1:** kartın tüm içeriğini (klasör yapısı dahil, dosya seçmeden) birinci aygıtta `01_RAW/20261124/<cihaz>/<kart>/` altına kopyala.\n4. **Checksum üret ve doğrula:** kaynak (kart) ve hedef (Kopya 1) dosyaları için checksum hesapla, karşılaştır; manifesti `_checksums/` altına kaydet. Uyuşmazlık varsa o kartı yeniden kopyala; ikinci kez uyuşmazsa kartı kullanma, ayır ve bildir.\n5. **Kopya 2:** aynı kartı **ayrı bir fiziksel aygıta** kopyala (tercihen karttan; Kopya 1'den kopyalanırsa manifestle doğrulanmalı) ve aynı checksum manifestine karşı doğrula.\n6. **Gözle kontrol:** her karttan ilk, orta ve son klibi aç; görüntü ve ses oynuyor mu, klip sayısı kartla aynı mı bak.\n7. **Ingest günlüğü:** kart kimliği, klip sayısı, toplam boyut (ölçülen), checksum sonucu, kopyalayan kişi, saat — `_checksums/ingest-log` içine yaz.\n8. **Kart serbest bırakma kuralı:** bir kart ancak **iki ayrı aygıtta iki doğrulanmış kopya** (adım 4 ve 5 başarılı) ve günlük kaydı (adım 7) tamamlandıktan sonra \"kopyalandı — serbest\" olarak işaretlenir. Bundan önce kart **formatlanmaz ve yeniden kullanılmaz**. Mümkünse kartlar kurguya başlanana kadar hiç silinmez.\n9. **Taşıma:** iki kopya mekândan ayrı çantalarda/ayrı kişilerle taşınır (kişi sayısı sorulacak).\n10. **Ofiste:** `01_RAW/` salt okunur yapılır. Üçüncü/mekân dışı kopya istenip istenmediği sorulmuştur.\n11. **Sıra:** mutfak 15:00'e kadar kullanılabildiği için (brief.md:10) mutfak kartları gün içinde ilk fırsatta kopyalanır; yeniden çekim imkânı en kısıtlı malzeme budur.\n12. Kaba kurgu, bu adımlar ve proxy tamamlanmadan başlamaz (tasks.csv:5).\n\n## Proxy and working copies\n\n- Proxy üretimi yalnızca doğrulanmış Kopya 1'den yapılır; karttan veya doğrulanmamış kopyadan değil.\n- Proxy biçimi, çözünürlüğü ve üretim aracı kaynaklarda **belirtilmemiş** → sorulacak. Çekim codec'i kurgu sisteminde doğrudan rahat oynuyorsa proxy gerekip gerekmediği de sahibin kararıdır; görev listesinde proxy planlıdır (tasks.csv:4).\n- Proxy'ler özgün kliple **aynı dosya adı, aynı timecode ve aynı ses kanal düzeni** ile üretilir; `02_PROXY/` altında RAW ile aynı alt klasör yapısında durur.\n- Kurgu çalışma kopyası üzerinde yapılır; `01_RAW/` hiçbir zaman kurgu yazılımı tarafından yazılmaz.\n- Proje dosyaları `04_PROJECT/` altında sürümlenir (`_vNN`); her çalışma gününün sonunda ve her müşteri gönderiminden önce yeni sürüm kaydedilir ve ikinci aygıta kopyalanır.\n- Renk ve ses (tasks.csv:6) ile nihai export, proxy'den değil **özgün malzemeye yeniden bağlanarak** yapılır; export öncesi \"çevrimdışı medya yok\" kontrolü yapılır.\n- 3 Reels kesimi (tasks.csv:8) aynı proje içinde ayrı sekanslar olarak tutulur: `reel01`, `reel02`, `reel03`.\n- Proxy'ler yeniden üretilebilir olduğundan yedekleme önceliği: RAW > proje dosyaları/altyazı/varlıklar > export > proxy.\n\n## Metadata to capture\n\n| Alan | Neden | Ne zaman |\n|---|---|---|\n| Proje kodu, müşteri adı | Tüm dosyaların tek projeye bağlanması | Proje açılışında |\n| Çekim tarihi (2026-11-24) | Klasörleme ve arşiv araması | Ingest'te |\n| Kamera/cihaz kimliği ve kart kimliği | Klibin kaynağına izlenebilmesi, kart serbest bırakma | Çekimde (kart etiketi) + ingest'te |\n| Özgün klip adı, timecode, süre | Proxy–özgün yeniden bağlama | Kamerada otomatik; ingest'te doğrulanır |\n| Codec, çözünürlük, kare hızı | Proxy ve export ayarları, uyumluluk | Ingest'te (dosyadan okunur) |\n| Mekân bölümü: salon / mutfak | Kurguda hızlı arama; mutfak malzemesi yeniden çekilemeyebilir (brief.md:10) | Çekimde not, ingest'te etiket |\n| Sahne/shot list numarası, iyi/kötü çekim notu | Shot list ile eşleme (tasks.csv:2), kurgu hızı | Çekimde |\n| Ses notu (senkron ses var/yok, kanal) | Ses miksajı ve altyazı için | Çekimde |\n| Checksum değeri ve doğrulama sonucu | Bütünlük kanıtı | Ingest'te, her kopyada |\n| Kopya konumları (aygıt 1, aygıt 2) | İki kopya kuralının denetimi | Ingest'te, günlükte |\n| Ingest yapan kişi ve saat | Sorumluluk ve hata izleme | Ingest'te |\n| Görünen kişiler ve izin durumu | Yayın hakkı; kişisel veri | Çekimde (izin belgesi varsa — sorulacak) |\n| Müzik: parça adı, kütüphane, lisans no/kapsamı, müşteri onayı tarihi | Lisans ve onay zorunluluğu (brief.md:9) | Parça seçiminde ve onayda |\n| Altyazı sürümü, dili (DE), metni onaylayan | Almanca altyazı zorunlu (brief.md:8) | Altyazı aşamasında |\n| Export sürümü, aşama (R1/R2/MASTER), tarih | Revizyon turlarının takibi (brief.md:7) | Her export'ta |\n| Müşteri geri bildirimi ve hangi sürüme ait olduğu | Değişikliklerin izlenmesi | Her revizyon turunda |\n| Teslim manifesti (dosya listesi + checksum) | Teslim edilenin kanıtı | Teslimde |\n\n## Handover and archive\n\n**Teslim paketi** (`07_DELIVERY/20261204/`, teslim 2026-12-04 12:00 — brief.md:6):\n\n- 1 × 60 sn tanıtım filmi, Almanca altyazılı (brief.md:4, 8)\n- 3 × 9:16 Reels kesimi (brief.md:4)\n- Altyazı ayrı dosya olarak da verilecekse altyazı dosyaları (biçim sorulacak)\n- Teslim manifesti: dosya adları, boyutlar (ölçülen), checksum'lar\n- Müzik lisans bilgisi (müşteriye verilmesi gerekiyorsa — sorulacak)\n\nTeknik şartname (codec, çözünürlük, kare hızı, ses seviyesi) ve teslim kanalı kaynaklarda **belirtilmemiş**.\n\n**Arşivde tutulması önerilenler** (nerede ve ne zamana kadar: **belirtilmemiş, sahibe soruldu**):\n\n| Ne | Öneri | Nerede | Ne zamana kadar |\n|---|---|---|---|\n| Ham malzeme (`01_RAW/` + checksum manifestleri) | Tut | Sorulacak (en az iki ayrı aygıt) | Sorulacak |\n| Proje dosyaları, altyazılar, varlıklar | Tut | Sorulacak | Sorulacak |\n| Master export'lar + teslim manifesti | Tut | Sorulacak | Sorulacak |\n| Lisans, onay ve izin belgeleri (`00_ADMIN/`) | Tut — en az kullanım hakkı süresince | Sorulacak | Sorulacak |\n| İnceleme export'ları (R1, R2) | Teslim onayından sonra silinebilir | — | Sahibin kararı |\n| Proxy'ler | Teslim onayından sonra silinebilir (yeniden üretilebilir) | — | Sahibin kararı |\n\nKurallar:\n\n- Saklama süresi yazılı olarak belirlenene kadar **hiçbir şey silinmez**.\n- Arşive almadan önce arşiv kopyası checksum manifestine karşı yeniden doğrulanır.\n- Çalışma aygıtlarındaki kopyalar ancak arşiv kopyaları doğrulandıktan sonra kaldırılır.\n- Malzemede kişiler göründüğü için saklama süresi ve silme tarihi belirlenirken kişisel veri yükümlülükleri sahibi tarafından değerlendirilmelidir (bu plan hukuki değerlendirme içermez).\n\n## Checks before delivery\n\n- [ ] Tüm kartlar için iki ayrı aygıtta iki kopya var ve checksum doğrulaması günlükte \"başarılı\"\n- [ ] Nihai export'lar proxy'den değil özgün malzemeden üretildi; çevrimdışı/eksik medya yok\n- [ ] Teslim paketinde tam olarak 4 video var: 1 × film60 + reel01, reel02, reel03 (brief.md:4)\n- [ ] 60 sn filmin süresi 60 saniye (brief.md:4)\n- [ ] 3 Reels kesimi 9:16 (brief.md:4)\n- [ ] Almanca altyazı her gerekli dosyada mevcut, senkron, yazım denetiminden geçti, güvenli alan içinde (özellikle 9:16) (brief.md:8)\n- [ ] Müzik lisanslı kütüphaneden; lisans belgesi `00_ADMIN/lisanslar/` içinde (brief.md:9)\n- [ ] Müziğe yazılı müşteri onayı alındı ve dosyalandı (brief.md:9)\n- [ ] Müşteri revizyonları işlendi; en fazla iki tur aşılmadı (brief.md:7)\n- [ ] Teknik şartname sahibinden/müşteriden alındı ve her dosya ona göre kontrol edildi (şu an eksik)\n- [ ] Her dosya baştan sona izlendi: siyah kare, takılma, ses kopması, yanlış sürüm grafiği yok\n- [ ] Dosya adları kalıba uygun; aşama `MASTER`, sürüm ve tarih doğru\n- [ ] Teslim manifesti (dosya listesi + checksum) oluşturuldu ve paketle birlikte\n- [ ] Proje dosyası, altyazı ve master'ların ikinci aygıtta güncel kopyası var\n- [ ] Görüntü/mekân izinleri dosyalandı (gerekiyorsa — sorulacak)\n- [ ] Teslim 2026-12-04 saat 12:00'den önce, insan onayıyla yapılacak (brief.md:6)\n\n## Missing information\n\nKaynaklarda bulunmayan ve sahibin vermesi gereken bilgiler:\n\n1. Hangi kamera(lar), codec/çözünürlük/kare hızı, kaç kart? (Veri hacmi bu olmadan hesaplanamaz; tahmin edilmedi.)\n2. Ayrı ses kaydı var mı (cihaz, biçim, kanal)? Röportaj/senkron ses var mı?\n3. Yedekleme için hangi depolama aygıtları mevcut, boş kapasiteleri ne? Üçüncü/mekân dışı kopya isteniyor mu?\n4. Ingest/checksum, kurgu ve proxy için hangi yazılımlar; tercih edilen checksum algoritması ve proxy biçimi/çözünürlüğü?\n5. Teslim teknik şartnamesi: 60 sn filmin en-boy oranı, çözünürlük, kare hızı, codec/konteyner, ses seviyesi hedefi; Reels çözünürlüğü ve süresi?\n6. Almanca altyazı gömülü mü, ayrı dosya mı (biçim), ikisi de mi? Reels'te de zorunlu mu? Konuşma dili ne, altyazı metnini kim yazıp onaylıyor?\n7. Saklama süresi: ham malzeme, proje dosyaları ve master'lar ne kadar süre, nerede tutulacak? Müşteriye ham malzeme verilecek mi?\n8. Teslim yöntemi/kanalı ve müşteri tarafında teslim alan kişi?\n9. Hangi müzik kütüphanesi; lisans kapsamı (süre, bölge, platform); müşteri müzik onayını kim, ne zamana kadar verir?\n10. Görünen kişiler ve mekân için izin belgeleri var mı; nerede, ne kadar süre saklanacak?\n11. Ofisin mevcut proje kodu ve dosya adlandırma standardı var mı? (Yoksa bu plandaki öneri kullanılır.)\n12. Müşteriden gelecek hazır materyal (logo, font, renkler, metinler, mevcut görüntüler) ve biçimi?\n13. Çekim günü mekânda kart boşaltma ve doğrulamayı kim yapacak? (tasks.csv'de tüm görevlerin sahibi Ozan; ayrı veri sorumlusu olacak mı?)\n\nEk not: Revizyon turlarının takvime sığıp sığmadığı bu planda hesaplanmadı; bu çalışma ortamında tarih hesaplama aracı (date_math) sunulmadığı için hiçbir tarih hesabı yapılmadı, yalnızca kaynakta yazan tarihler aktarıldı.\n\n## Not done\n\nHiçbir şey gönderilmedi, yayımlanmadı, imzalanmadı, faturalanmadı veya değiştirilmedi. Bu belge yalnızca insan incelemesi için hazırlanmış bir taslaktır; klasör oluşturulmadı, dosya kopyalanmadı, kart işlenmedi, müşteriyle iletişime geçilmedi. Kaynak dosyalar yalnızca okundu.\n"
+  "art_8f3171c8bbcf4c83": "# Media and data plan — Örnek Restoran (60 sn tanıtım filmi + 3 × 9:16 Reels)\n\n> Durum: insan incelemesi için taslak. Brif sentetik bir örnektir, gerçek müşteri değildir (brief.md:1).\n> Kaynaklar: `brief.md`, `tasks.csv`. Kaynakta olmayan her şey \"Missing information\" bölümünde soru olarak listelenmiştir; hiçbir boyut, bitrate, donanım veya yazılım varsayılmamıştır.\n\n## Inputs and volumes\n\nKaynaklarda belirtilenler:\n\n| Girdi | Belirtilen | Kaynak |\n|---|---|---|\n| Müşteri | Örnek Restoran GmbH (kurgusal) | brief.md:3 |\n| Teslim edilecekler | 1 × 60 saniyelik tanıtım filmi, 3 × 9:16 Reels kesimi | brief.md:4 |\n| Çekim | Tek gün, tek mekân (restoran salonu ve mutfak), 2026-11-24 | brief.md:5 |\n| Mekân kısıtı | Mutfak çekim günü 15:00'e kadar kullanılabilir | brief.md:10 |\n| Teslim | 2026-12-04, saat 12:00 | brief.md:6 |\n| Revizyon | En fazla iki tur; müşteri geri bildirimi her turda 2 iş günü içinde | brief.md:7 |\n| Altyazı | Almanca, zorunlu | brief.md:8 |\n| Müzik | Lisanslı kütüphaneden; müşteri onayı gerekir | brief.md:9 |\n| Yedekleme ve proxy için ayrılan süre | 2 saat, sahibi Ozan, çekim gününden sonra | tasks.csv:4 |\n| Bağımlılık | Kaba kurgu, yedekleme ve proxy bitmeden başlamaz | tasks.csv:5 |\n| Teslim QC ve export | 2 saat, sahibi Ozan | tasks.csv:9 |\n\nKaynaklarda **belirtilmeyenler** (tahmin edilmedi):\n\n- Kamera sayısı, codec, çözünürlük, kare hızı, kart sayısı ve kapasitesi → ham veri hacmi **bilinmiyor**.\n- Ayrı ses kaydı olup olmadığı ve biçimi.\n- Müşteriden gelecek hazır materyal (logo, font vb.).\n- Mevcut depolama kapasitesi.\n\nSonuç: Çekim günü çıkacak toplam veri hacmi ve dolayısıyla 2 saatlik yedekleme/proxy tahmininin (tasks.csv:4) yeterli olup olmadığı bu bilgiler gelmeden değerlendirilemez.\n\n## Folder and naming scheme\n\nÖneridir; ofisin mevcut bir standardı varsa o geçerlidir (bkz. Missing information, madde 11). `<PROJE>` = `2026_ORNEK-RESTORAN` (önerilen proje kodu).\n\n```\n2026_ORNEK-RESTORAN/\n├── 00_ADMIN/\n│   ├── brief/                 # brief.md, tasks.csv kopyaları\n│   ├── izinler/               # görüntü ve mekân izinleri (varsa)\n│   └── lisanslar/             # müzik lisans belgesi, müşteri onayları\n├── 01_RAW/                    # SALT OKUNUR — karttan birebir kopya, asla değiştirilmez\n│   └── 20261124/\n│       ├── CAM-A/\n│       │   ├── CARD01/        # kartın tüm klasör yapısı olduğu gibi\n│       │   └── CARD02/\n│       ├── AUDIO/\n│       │   └── CARD01/\n│       └── _checksums/        # kart başına checksum manifesti + ingest günlüğü\n├── 02_PROXY/\n│   └── 20261124/CAM-A/        # RAW ile aynı alt yapı, aynı dosya adları\n├── 03_ASSETS/\n│   ├── musteri/               # logo, font, müşteri materyali\n│   ├── muzik/                 # lisanslı parçalar\n│   └── grafik/\n├── 04_PROJECT/                # kurgu proje dosyaları (sürümlü)\n├── 05_SUBTITLES/              # Almanca altyazı dosyaları (sürümlü)\n├── 06_EXPORTS/\n│   ├── review/                # müşteri inceleme sürümleri (R1, R2)\n│   └── master/                # onaylı nihai dosyalar\n└── 07_DELIVERY/\n    └── 20261204/              # müşteriye giden paket + teslim manifesti\n```\n\nDosya adı kalıpları:\n\n- **Ham malzeme:** kamera/kayıt cihazının verdiği özgün ad **değiştirilmez**. Ayırt edicilik klasör yolu ile sağlanır (`tarih/cihaz/kart`).\n- **Proxy:** özgün klip adıyla birebir aynı ad (yeniden bağlama için), yalnızca `02_PROXY/` altında.\n- **Proje dosyası:** `ORNEK-RESTORAN_<icerik>_v<NN>` — örn. `ORNEK-RESTORAN_film60_v03`\n- **Export / teslim:**\n  `ORNEK-RESTORAN_<icerik>_<oran>_<dil>_<asama>_v<NN>_<YYYYMMDD>.<uzanti>`\n  - `<icerik>`: `film60` | `reel01` | `reel02` | `reel03`\n  - `<oran>`: `9x16` (Reels için belirtilmiş, brief.md:4); 60 sn filmin oranı belirtilmemiş → sorulacak\n  - `<dil>`: `DE-sub` (Almanca altyazılı) | `clean` (altyazısız, istenirse)\n  - `<asama>`: `R1` | `R2` (en fazla iki revizyon turu, brief.md:7) | `MASTER`\n  - Örnek: `ORNEK-RESTORAN_reel02_9x16_DE-sub_R1_v01_<YYYYMMDD>.<uzanti>`\n- **Altyazı:** `ORNEK-RESTORAN_<icerik>_DE_v<NN>.<uzanti>`\n- Kurallar: boşluk ve Türkçe/Almanca özel karakter yok (ASCII), tarih `YYYYMMDD`, sürüm iki haneli, \"final\" kelimesi kullanılmaz — nihai sürüm yalnızca `MASTER` aşamasıdır.\n\n## Ingest, verification and backup\n\nAraç, checksum algoritması ve depolama aygıtları kaynaklarda adlandırılmamıştır; aşağıdaki adımlar araçtan bağımsızdır.\n\n1. **Çekimden önce (2026-11-24 öncesi):** iki ayrı fiziksel depolama aygıtının hazır ve yeterli boş alana sahip olduğunu doğrula (kapasite ihtiyacı kamera/codec bilgisi gelince hesaplanır). Klasör ağacını boş olarak her iki aygıtta oluştur.\n2. **Kartları etiketle:** her kart `CAM-A_CARD01` gibi fiziksel etiket taşır. Dolan kart yazma korumasına alınır (varsa) ve \"çekildi — kopyalanmadı\" kutusuna/tarafına konur.\n3. **Kopya 1:** kartın tüm içeriğini (klasör yapısı dahil, dosya seçmeden) birinci aygıtta `01_RAW/20261124/<cihaz>/<kart>/` altına kopyala.\n4. **Checksum üret ve doğrula:** kaynak (kart) ve hedef (Kopya 1) dosyaları için checksum hesapla, karşılaştır; manifesti `_checksums/` altına kaydet. Uyuşmazlık varsa o kartı yeniden kopyala; ikinci kez uyuşmazsa kartı kullanma, ayır ve bildir.\n5. **Kopya 2:** aynı kartı **ayrı bir fiziksel aygıta** kopyala (tercihen karttan; Kopya 1'den kopyalanırsa manifestle doğrulanmalı) ve aynı checksum manifestine karşı doğrula.\n6. **Gözle kontrol:** her karttan ilk, orta ve son klibi aç; görüntü ve ses oynuyor mu, klip sayısı kartla aynı mı bak.\n7. **Ingest günlüğü:** kart kimliği, klip sayısı, toplam boyut (ölçülen), checksum sonucu, kopyalayan kişi, saat — `_checksums/ingest-log` içine yaz.\n8. **Kart serbest bırakma kuralı:** bir kart ancak **iki ayrı aygıtta iki doğrulanmış kopya** (adım 4 ve 5 başarılı) ve günlük kaydı (adım 7) tamamlandıktan sonra \"kopyalandı — serbest\" olarak işaretlenir. Bundan önce kart **formatlanmaz ve yeniden kullanılmaz**. Mümkünse kartlar kurguya başlanana kadar hiç silinmez.\n9. **Taşıma:** iki kopya mekândan ayrı çantalarda/ayrı kişilerle taşınır (kişi sayısı sorulacak).\n10. **Ofiste:** `01_RAW/` salt okunur yapılır. Üçüncü/mekân dışı kopya istenip istenmediği sorulmuştur.\n11. **Sıra:** mutfak 15:00'e kadar kullanılabildiği için (brief.md:10) mutfak kartları gün içinde ilk fırsatta kopyalanır; yeniden çekim imkânı en kısıtlı malzeme budur.\n12. Kaba kurgu, bu adımlar ve proxy tamamlanmadan başlamaz (tasks.csv:5).\n\n## Proxy and working copies\n\n- Proxy üretimi yalnızca doğrulanmış Kopya 1'den yapılır; karttan veya doğrulanmamış kopyadan değil.\n- Proxy biçimi, çözünürlüğü ve üretim aracı kaynaklarda **belirtilmemiş** → sorulacak. Çekim codec'i kurgu sisteminde doğrudan rahat oynuyorsa proxy gerekip gerekmediği de sahibin kararıdır; görev listesinde proxy planlıdır (tasks.csv:4).\n- Proxy'ler özgün kliple **aynı dosya adı, aynı timecode ve aynı ses kanal düzeni** ile üretilir; `02_PROXY/` altında RAW ile aynı alt klasör yapısında durur.\n- Kurgu çalışma kopyası üzerinde yapılır; `01_RAW/` hiçbir zaman kurgu yazılımı tarafından yazılmaz.\n- Proje dosyaları `04_PROJECT/` altında sürümlenir (`_vNN`); her çalışma gününün sonunda ve her müşteri gönderiminden önce yeni sürüm kaydedilir ve ikinci aygıta kopyalanır.\n- Renk ve ses (tasks.csv:6) ile nihai export, proxy'den değil **özgün malzemeye yeniden bağlanarak** yapılır; export öncesi \"çevrimdışı medya yok\" kontrolü yapılır.\n- 3 Reels kesimi (tasks.csv:8) aynı proje içinde ayrı sekanslar olarak tutulur: `reel01`, `reel02`, `reel03`.\n- Proxy'ler yeniden üretilebilir olduğundan yedekleme önceliği: RAW > proje dosyaları/altyazı/varlıklar > export > proxy.\n\n## Metadata to capture\n\n| Alan | Neden | Ne zaman |\n|---|---|---|\n| Proje kodu, müşteri adı | Tüm dosyaların tek projeye bağlanması | Proje açılışında |\n| Çekim tarihi (2026-11-24) | Klasörleme ve arşiv araması | Ingest'te |\n| Kamera/cihaz kimliği ve kart kimliği | Klibin kaynağına izlenebilmesi, kart serbest bırakma | Çekimde (kart etiketi) + ingest'te |\n| Özgün klip adı, timecode, süre | Proxy–özgün yeniden bağlama | Kamerada otomatik; ingest'te doğrulanır |\n| Codec, çözünürlük, kare hızı | Proxy ve export ayarları, uyumluluk | Ingest'te (dosyadan okunur) |\n| Mekân bölümü: salon / mutfak | Kurguda hızlı arama; mutfak malzemesi yeniden çekilemeyebilir (brief.md:10) | Çekimde not, ingest'te etiket |\n| Sahne/shot list numarası, iyi/kötü çekim notu | Shot list ile eşleme (tasks.csv:2), kurgu hızı | Çekimde |\n| Ses notu (senkron ses var/yok, kanal) | Ses miksajı ve altyazı için | Çekimde |\n| Checksum değeri ve doğrulama sonucu | Bütünlük kanıtı | Ingest'te, her kopyada |\n| Kopya konumları (aygıt 1, aygıt 2) | İki kopya kuralının denetimi | Ingest'te, günlükte |\n| Ingest yapan kişi ve saat | Sorumluluk ve hata izleme | Ingest'te |\n| Görünen kişiler ve izin durumu | Yayın hakkı; kişisel veri | Çekimde (izin belgesi varsa — sorulacak) |\n| Müzik: parça adı, kütüphane, lisans no/kapsamı, müşteri onayı tarihi | Lisans ve onay zorunluluğu (brief.md:9) | Parça seçiminde ve onayda |\n| Altyazı sürümü, dili (DE), metni onaylayan | Almanca altyazı zorunlu (brief.md:8) | Altyazı aşamasında |\n| Export sürümü, aşama (R1/R2/MASTER), tarih | Revizyon turlarının takibi (brief.md:7) | Her export'ta |\n| Müşteri geri bildirimi ve hangi sürüme ait olduğu | Değişikliklerin izlenmesi | Her revizyon turunda |\n| Teslim manifesti (dosya listesi + checksum) | Teslim edilenin kanıtı | Teslimde |\n\n## Handover and archive\n\n**Teslim paketi** (`07_DELIVERY/20261204/`, teslim 2026-12-04 12:00 — brief.md:6):\n\n- 1 × 60 sn tanıtım filmi, Almanca altyazılı (brief.md:4, 8)\n- 3 × 9:16 Reels kesimi (brief.md:4)\n- Altyazı ayrı dosya olarak da verilecekse altyazı dosyaları (biçim sorulacak)\n- Teslim manifesti: dosya adları, boyutlar (ölçülen), checksum'lar\n- Müzik lisans bilgisi (müşteriye verilmesi gerekiyorsa — sorulacak)\n\nTeknik şartname (codec, çözünürlük, kare hızı, ses seviyesi) ve teslim kanalı kaynaklarda **belirtilmemiş**.\n\n**Arşivde tutulması önerilenler** (nerede ve ne zamana kadar: **belirtilmemiş, sahibe soruldu**):\n\n| Ne | Öneri | Nerede | Ne zamana kadar |\n|---|---|---|---|\n| Ham malzeme (`01_RAW/` + checksum manifestleri) | Tut | Sorulacak (en az iki ayrı aygıt) | Sorulacak |\n| Proje dosyaları, altyazılar, varlıklar | Tut | Sorulacak | Sorulacak |\n| Master export'lar + teslim manifesti | Tut | Sorulacak | Sorulacak |\n| Lisans, onay ve izin belgeleri (`00_ADMIN/`) | Tut — en az kullanım hakkı süresince | Sorulacak | Sorulacak |\n| İnceleme export'ları (R1, R2) | Teslim onayından sonra silinebilir | — | Sahibin kararı |\n| Proxy'ler | Teslim onayından sonra silinebilir (yeniden üretilebilir) | — | Sahibin kararı |\n\nKurallar:\n\n- Saklama süresi yazılı olarak belirlenene kadar **hiçbir şey silinmez**.\n- Arşive almadan önce arşiv kopyası checksum manifestine karşı yeniden doğrulanır.\n- Çalışma aygıtlarındaki kopyalar ancak arşiv kopyaları doğrulandıktan sonra kaldırılır.\n- Malzemede kişiler göründüğü için saklama süresi ve silme tarihi belirlenirken kişisel veri yükümlülükleri sahibi tarafından değerlendirilmelidir (bu plan hukuki değerlendirme içermez).\n\n## Checks before delivery\n\n- [ ] Tüm kartlar için iki ayrı aygıtta iki kopya var ve checksum doğrulaması günlükte \"başarılı\"\n- [ ] Nihai export'lar proxy'den değil özgün malzemeden üretildi; çevrimdışı/eksik medya yok\n- [ ] Teslim paketinde tam olarak 4 video var: 1 × film60 + reel01, reel02, reel03 (brief.md:4)\n- [ ] 60 sn filmin süresi 60 saniye (brief.md:4)\n- [ ] 3 Reels kesimi 9:16 (brief.md:4)\n- [ ] Almanca altyazı her gerekli dosyada mevcut, senkron, yazım denetiminden geçti, güvenli alan içinde (özellikle 9:16) (brief.md:8)\n- [ ] Müzik lisanslı kütüphaneden; lisans belgesi `00_ADMIN/lisanslar/` içinde (brief.md:9)\n- [ ] Müziğe yazılı müşteri onayı alındı ve dosyalandı (brief.md:9)\n- [ ] Müşteri revizyonları işlendi; en fazla iki tur aşılmadı (brief.md:7)\n- [ ] Teknik şartname sahibinden/müşteriden alındı ve her dosya ona göre kontrol edildi (şu an eksik)\n- [ ] Her dosya baştan sona izlendi: siyah kare, takılma, ses kopması, yanlış sürüm grafiği yok\n- [ ] Dosya adları kalıba uygun; aşama `MASTER`, sürüm ve tarih doğru\n- [ ] Teslim manifesti (dosya listesi + checksum) oluşturuldu ve paketle birlikte\n- [ ] Proje dosyası, altyazı ve master'ların ikinci aygıtta güncel kopyası var\n- [ ] Görüntü/mekân izinleri dosyalandı (gerekiyorsa — sorulacak)\n- [ ] Teslim 2026-12-04 saat 12:00'den önce, insan onayıyla yapılacak (brief.md:6)\n\n## Missing information\n\nKaynaklarda bulunmayan ve sahibin vermesi gereken bilgiler:\n\n1. Hangi kamera(lar), codec/çözünürlük/kare hızı, kaç kart? (Veri hacmi bu olmadan hesaplanamaz; tahmin edilmedi.)\n2. Ayrı ses kaydı var mı (cihaz, biçim, kanal)? Röportaj/senkron ses var mı?\n3. Yedekleme için hangi depolama aygıtları mevcut, boş kapasiteleri ne? Üçüncü/mekân dışı kopya isteniyor mu?\n4. Ingest/checksum, kurgu ve proxy için hangi yazılımlar; tercih edilen checksum algoritması ve proxy biçimi/çözünürlüğü?\n5. Teslim teknik şartnamesi: 60 sn filmin en-boy oranı, çözünürlük, kare hızı, codec/konteyner, ses seviyesi hedefi; Reels çözünürlüğü ve süresi?\n6. Almanca altyazı gömülü mü, ayrı dosya mı (biçim), ikisi de mi? Reels'te de zorunlu mu? Konuşma dili ne, altyazı metnini kim yazıp onaylıyor?\n7. Saklama süresi: ham malzeme, proje dosyaları ve master'lar ne kadar süre, nerede tutulacak? Müşteriye ham malzeme verilecek mi?\n8. Teslim yöntemi/kanalı ve müşteri tarafında teslim alan kişi?\n9. Hangi müzik kütüphanesi; lisans kapsamı (süre, bölge, platform); müşteri müzik onayını kim, ne zamana kadar verir?\n10. Görünen kişiler ve mekân için izin belgeleri var mı; nerede, ne kadar süre saklanacak?\n11. Ofisin mevcut proje kodu ve dosya adlandırma standardı var mı? (Yoksa bu plandaki öneri kullanılır.)\n12. Müşteriden gelecek hazır materyal (logo, font, renkler, metinler, mevcut görüntüler) ve biçimi?\n13. Çekim günü mekânda kart boşaltma ve doğrulamayı kim yapacak? (tasks.csv'de tüm görevlerin sahibi Ozan; ayrı veri sorumlusu olacak mı?)\n\nEk not: Revizyon turlarının takvime sığıp sığmadığı bu planda hesaplanmadı; bu çalışma ortamında tarih hesaplama aracı (date_math) sunulmadığı için hiçbir tarih hesabı yapılmadı, yalnızca kaynakta yazan tarihler aktarıldı.\n\n## Not done\n\nHiçbir şey gönderilmedi, yayımlanmadı, imzalanmadı, faturalanmadı veya değiştirilmedi. Bu belge yalnızca insan incelemesi için hazırlanmış bir taslaktır; klasör oluşturulmadı, dosya kopyalanmadı, kart işlenmedi, müşteriyle iletişime geçilmedi. Kaynak dosyalar yalnızca okundu.\n",
+  "art_0fa9c5fd29c44db8": "# Edit plan — Nuova Morio · Aralık Reels ve foto serisi\n\nHazırlayan rol: Video ve Foto Editörü (yalnızca planlama; ham görüntüler bu rolde yok, çekimler görülmedi).\nTek kaynak: `brief.md` (sahibin 29 Kasım 2026 tarihli mesajı, brief.md:3).\nBugün: 2026-11-29, Pazar (brief.md:10). Teslim: 2026-11-30, Pazartesi (brief.md:9). Kalan süre: 1 gün.\n\n**Durum özeti:** Brif adetleri, iş kartlarını, teslim gününü ve kurgu ortamını veriyor. Süre, en-boy oranı, altyazı, müzik, renk, çekim listesi ve teknik export özellikleri brifte yok; bunlar aşağıda \"Missing information\" altında sorulmuştur ve bu planda uydurulmamıştır. Teslime 1 gün kaldığı için 1–3 numaralı eksikler bugün yanıtlanmazsa plan uygulanamaz.\n\n## Deliverables and versions\n\n| version | duration | aspect ratio | subtitles | source file:line |\n|---|---|---|---|---|\n| NM 12.1 — Instagram Reels | brifte yok | brifte yok | brifte yok | brief.md:6, brief.md:11 |\n| NM 12.2 — Instagram Reels | brifte yok | brifte yok | brifte yok | brief.md:6, brief.md:11 |\n| NM 12.3 — Instagram Reels | brifte yok | brifte yok | brifte yok | brief.md:6, brief.md:11 |\n| NM 12.4 — Instagram Reels | brifte yok | brifte yok | brifte yok | brief.md:6, brief.md:11 |\n| NM 12.5 — Instagram Reels (yedek) | brifte yok | brifte yok | brifte yok | brief.md:11 |\n| FOTO-NM — foto serisi, 15 adet | — | brifte yok | — | brief.md:8, brief.md:11 |\n\nNotlar:\n- Brif \"en az 4\" Reels istiyor (brief.md:7). Beş kart var; NM 12.5 \"yedek\" olarak işaretli (brief.md:11). Yedeğin hangi koşulda teslim edileceği brifte yok.\n- Kartların Reels'lerle bire bir eşleşmesi kart adlarından çıkarılmıştır (yorum); brif bunu açıkça söylemiyor.\n- Brifte bir \"ana kurgu\" ve ondan türeyen kısa versiyonlar tanımlı değil; her kart ayrı bir teslim olarak ele alınmıştır.\n\n## Edit stages\n\nBrifte görev listesi ve süre tahmini yok; \"estimate\" sütunu bu yüzden boş bırakılmıştır. Planlanan tarihler yalnızca brifteki iki tarihe (bugün ve teslim günü) dayanır; saatler belirtilmemiştir çünkü teslim saati bilinmiyor.\n\n| stage | work | estimate from the task list if given | depends on | planned date |\n|---|---|---|---|---|\n| 1. Eksiklerin kapatılması | \"Missing information\" 1–3 ve 6'nın sahibinden yanıtı | verilmemiş | sahibi | 2026-11-29 |\n| 2. İçe aktarma ve düzen | Ham görüntü ve fotoğrafların iş istasyonuna alınması, kart bazında (NM 12.1–12.5, FOTO-NM) bin yapısı, Premiere Pro projesi (brief.md:12) | verilmemiş | 1; ham materyalin konumu | 2026-11-29 |\n| 3. Seçki | Kart başına kullanılabilir çekimlerin işaretlenmesi; 15 foto için aday seçki | verilmemiş | 2 | 2026-11-29 |\n| 4. Kaba kurgu | NM 12.1–12.4 kaba kurgu; NM 12.5 için karar gelene kadar yalnızca seçki | verilmemiş | 3; süre ve oran bilgisi | 2026-11-29 |\n| 5. İnce kurgu | Ritim, geçişler, varsa ekran yazısı/altyazı | verilmemiş | 4; altyazı kararı ve metinler | 2026-11-29 |\n| 6. Ses ve müzik | Müzik yerleşimi, ses dengeleme | verilmemiş | 5; müzik seçimi ve lisans onayı | 2026-11-30 |\n| 7. Renk | Renk düzeltme ve tutarlılık (Reels'ler arası ve fotolarla) | verilmemiş | 5; renk/marka tercihi | 2026-11-30 |\n| 8. Foto işleme | 15 fotoğrafın düzenlenmesi ve dışa aktarımı | verilmemiş | 3; foto özellikleri | 2026-11-30 |\n| 9. Export ve QC | Aşağıdaki kontrol listesi | verilmemiş | 6, 7, 8; teknik özellikler | 2026-11-30 |\n| 10. İnsan onayı | Sahibin incelemesi; teslimi sahibi yapar (bu rol gönderemez) | verilmemiş | 9 | 2026-11-30 |\n\nRisk: Teslime 1 gün var ve bugün Pazar. Müşteri revizyon turu için brifte süre ayrılmamış; revizyon bekleniyorsa 2026-11-30 teslimi sıkışır. Öncelik önerisi: önce zorunlu 4 Reels (NM 12.1–12.4) ve 15 foto, sonra yedek NM 12.5.\n\n## Structure proposal\n\n**Tümü öneri** — çekimler görülmedi ve brifte içerik/çekim listesi yok; aşağıdaki iskelet içerikten bağımsız, genel bir Reels yapısıdır ve belirli bir çekimi tarif etmez.\n\n- Ana kurgu / kısa versiyon ayrımı: Brifte bir ana kurgu tanımlı değil. **Öneri:** her kart (NM 12.1–12.4) kendi başına bağımsız bir Reels olarak kurulsun; türetme yapılmasın. Sahibi bir ana kurgudan kısaltma istiyorsa bunu belirtmeli.\n- Her Reels için beat iskeleti (**öneri**):\n  1. Açılış / kanca — ilk saniyelerde en güçlü görüntü.\n  2. Konunun kurulması — kartın konusu (brifte yok; sahibinden gelecek).\n  3. Gelişme — ritme göre kesilen orta bölüm.\n  4. Kapanış — marka/çağrı kartı (isteniyorsa; brifte yok).\n- NM 12.5 (yedek) (**öneri**): diğer dört karttan biri onaylanmazsa yerine geçecek şekilde aynı iskeletle hazırlansın; ancak 12.1–12.4 kilitlendikten sonra işlensin.\n- Seri tutarlılığı (**öneri**): dört Reels'te aynı yazı stili, aynı kapanış ve aynı renk yaklaşımı — ayrıntılar müşteri tercihleri gelince belirlenir.\n\n## Sound, music and colour\n\nBrifte ses, müzik ve renk hakkında hiçbir kısıt yok. Bu nedenle:\n\n- **Müzik:** Parça seçimi ve lisansı brifte yok. Lisans kaynağı ve kapsamı (ticari Instagram kullanımı, müşteri hesabında yayın) yazılı olarak doğrulanmadan hiçbir parça nihai export'a girmemeli. Onay gerekir: sahibi (ve gerekiyorsa müşteri).\n- **Ses:** Orijinal ortam sesi, seslendirme veya yalnızca müzik mi kullanılacağı belli değil. Ses seviyesi hedefi brifte yok.\n- **Renk:** Look/LUT, marka renkleri, logo kullanımı brifte yok. Kaynak görüntünün kamera profili/renk uzayı bilinmiyor.\n- **Onay ihtiyaçları:** müzik lisansı, görüntüdeki kişilerin izinleri, müşteri marka unsurları — hepsi sahibinden teyit bekliyor.\n- **Ortam:** Kurgu O.K. Film iş istasyonunda, Adobe Premiere Pro ile, sahibin mevcut otomasyon skill'leri kullanılarak yapılacak (brief.md:12). Hangi skill'lerin hangi aşamada kullanılacağı brifte belirtilmemiş.\n\n## Photo work\n\n- Foto serisi isteniyor: 15 adet (brief.md:8), iş kartı FOTO-NM (brief.md:11).\n- Seçki, rötuş düzeyi, kırpma oranı, format, boyut ve renk profili brifte yok (bkz. Missing information 5).\n- Plan: aday seçki → sahibinin seçki onayı → temel düzeltme (pozlama, beyaz dengesi, kırpma) → Reels'lerle renk tutarlılığı kontrolü → dışa aktarım. Rötuşun kapsamı yanıt gelene kadar temel düzeltmeyle sınırlı tutulmalı.\n\n## Export and QC checklist\n\nTeknik değerler (çözünürlük, kare hızı, codec, bitrate, ses seviyesi, renk profili) brifte olmadığından burada sayı verilmemiştir; yanıt gelince doldurulacak.\n\n- [ ] Teslim adedi: en az 4 Reels hazır (brief.md:7)\n- [ ] Her Reels doğru iş kartıyla eşleşiyor: NM 12.1, 12.2, 12.3, 12.4 (brief.md:11)\n- [ ] NM 12.5 (yedek) için karar alındı: teslim edilecek / bekletilecek\n- [ ] Foto adedi: tam 15 (brief.md:8)\n- [ ] En-boy oranı, çözünürlük, kare hızı sahibinin verdiği özelliklere uygun (değerler bekleniyor)\n- [ ] Codec / bitrate / dosya formatı sahibinin verdiği özelliklere uygun (değerler bekleniyor)\n- [ ] Ses seviyesi hedefe uygun; kırpılma/patlama yok (hedef bekleniyor)\n- [ ] Müzik lisansı yazılı olarak doğrulandı\n- [ ] Altyazı/ekran yazısı kararı uygulandı; yazım ve müşteri adı (\"Nuova Morio\") kontrol edildi (brief.md:5)\n- [ ] Yazılar ve önemli görüntü Instagram arayüzünün kapattığı alanların dışında (güvenli alan ölçüsü bekleniyor)\n- [ ] Her Reels baştan sona izlendi: siyah kare, atlanan kare, yanlış kesim, senkron kayması yok\n- [ ] Reels'ler arası ve fotolarla renk tutarlılığı kontrol edildi\n- [ ] Fotoğraflar: format, boyut, renk profili özelliklere uygun (değerler bekleniyor)\n- [ ] Dosya adlandırma iş kartı kodlarını içeriyor (adlandırma kuralı bekleniyor)\n- [ ] Görüntüdeki kişiler için izinler teyit edildi\n- [ ] Export'lar sahibinin incelemesine sunuldu; teslimi sahibi yapar\n\n## Missing information\n\nAşağıdakiler brifte yok ve sahibinden gelmesi gerekiyor (hepsi report_missing ile kaydedildi):\n\n1. Her Reels (NM 12.1–12.5) için süre, konu/içerik ve çekim listesi; ham görüntülerin konumu ve hangi karta ait oldukları.\n2. Teknik teslim özellikleri: en-boy oranı, çözünürlük, kare hızı, codec/bitrate, ses seviyesi hedefi, dosya adlandırma, teslim kanalı.\n3. Altyazı / ekran yazısı isteniyor mu, hangi dil(ler)de; metinleri kim sağlıyor.\n4. Müzik parçaları, lisans kaynağı ve kapsamı; müşterinin ses, renk (look/LUT, marka renkleri) ve logo tercihleri.\n5. Foto serisi (FOTO-NM, 15 adet): seçki kimde, ham dosyalar nerede, rötuş düzeyi, format/boyut/kırpma oranı, renk profili.\n6. Görev listesi ve süre tahminleri; 2026-11-30 için teslim saati; onayı kimin ne zaman vereceği; müşteri revizyon turu olup olmadığı.\n7. NM 12.5 (yedek) hangi koşulda kurgulanıp teslim edilecek; \"en az 4\"ten fazlası bekleniyor mu.\n8. Görüntüdeki kişiler (personel/misafir) için kullanım izinleri; müşterinin zorunlu veya yasaklı içerikleri (menü fiyatları, logo, etiket, kapanış kartı).\n\n## Not done\n\n- Hiçbir şey gönderilmedi, yayınlanmadı, imzalanmadı, faturalandırılmadı veya değiştirilmedi.\n- Kurgu, renk, ses veya foto işlemi yapılmadı; bu belge yalnızca bir plandır.\n- Ham görüntüler ve fotoğraflar görülmedi; hiçbir çekim tarif edilmedi.\n- Premiere Pro projesi açılmadı, otomasyon skill'leri çalıştırılmadı, export alınmadı.\n- Müşteriyle veya üçüncü kişilerle iletişim kurulmadı; müzik lisansı alınmadı.\n- Süre tahminleri ve teknik özellikler brifte olmadığı için yazılmadı; uydurulmadı.\n",
+  "art_2e6fd61f64ea4c90": "# Edit plan — Palace · Aralık Reels ve foto serisi\n\nDurum: insan incelemesi için taslak plan. Tek kaynak `brief.md` (sahibin 29 Kasım 2026 tarihli mesajı, brief.md:3). Çekim malzemesi elimde yok; hiçbir plan/çekim tarif edilmemiştir, çünkü kaynakta yazılı çekim yok.\n\n- Müşteri: Palace (restoran) — brief.md:5\n- İş: Instagram Reels kurgusu ve foto serisi — brief.md:6\n- Teslim: Pazartesi, 2026-11-30 — brief.md:9 (date_math: 2026-11-30 = Pazartesi, doğrulandı)\n- Bugün: 2026-11-29, Pazar — brief.md:10 (date_math: doğrulandı; teslime 1 gün var)\n- Kurgu ortamı: O.K. Film iş istasyonu, Adobe Premiere Pro, sahibin mevcut otomasyon skill'leri ile — brief.md:12\n\n## Deliverables and versions\n\n| version | duration | aspect ratio | subtitles | source file:line |\n|---|---|---|---|---|\n| Reels 1 (iş kartı NM 12.6 — varsayım, aşağıya bakın) | brifte yok | brifte yok | brifte yok | brief.md:7, brief.md:11 |\n| Reels 2 (NM 12.7 — varsayım) | brifte yok | brifte yok | brifte yok | brief.md:7, brief.md:11 |\n| Reels 3 (NM 12.8 — varsayım) | brifte yok | brifte yok | brifte yok | brief.md:7, brief.md:11 |\n| Reels 4 (NM 12.9 — varsayım) | brifte yok | brifte yok | brifte yok | brief.md:7, brief.md:11 |\n| Foto serisi, 15 adet (FOTO-PAL) | — | brifte yok | — | brief.md:8, brief.md:11 |\n\nNotlar:\n- Brif 4 Reels ve dört NM kartı (NM 12.6–12.9) sayıyor; \"her kart = bir Reels\" eşleşmesi brifte açıkça yazmıyor, benim yorumumdur ve sahip tarafından doğrulanmalı.\n- Süre, en-boy oranı ve altyazı bilgisi brifte yok; uydurulmadı, \"Missing information\" bölümüne taşındı.\n- Brifte bir \"ana kurgu + kısa versiyonlar\" yapısı tanımlı değil; dört Reels eşit düzeyde ayrı teslim olarak ele alındı.\n\n## Edit stages\n\nGörev listesinde süre tahmini verilmemiş (brifte yalnızca kart adları var, brief.md:11); bu yüzden tahmin sütunu boş. Teslime 1 gün kaldığı için (2026-11-29 → 2026-11-30) tüm aşamalar bu iki güne sığmak zorunda; saat dağılımı sahibin tahminlerine bağlı.\n\n| stage | work | estimate from the task list if given | depends on | planned date |\n|---|---|---|---|---|\n| 1. Girdi netleştirme | Eksik bilgilerin (aşağıda) sahipten alınması; kart–Reels eşleşmesinin doğrulanması | verilmemiş | sahip | 2026-11-29 |\n| 2. Malzeme alımı ve düzenleme | Çekimlerin iş istasyonuna alınması, Premiere Pro projesinin kurulması, kartlara göre bin'ler (NM 12.6–12.9, FOTO-PAL) | verilmemiş | 1; malzemenin konumu (eksik) | 2026-11-29 |\n| 3. Seçim (selects) | Her Reels için kullanılabilir planların işaretlenmesi; foto için 15 karenin ön seçimi | verilmemiş | 2 | 2026-11-29 |\n| 4. Kaba kurgu ×4 | Dört Reels'in kaba kurgusu | verilmemiş | 3; süre/format bilgisi (eksik) | 2026-11-29 |\n| 5. İnce kurgu ×4 | Ritim, kesim noktaları, varsa ekran yazısı/altyazı | verilmemiş | 4; metin ve altyazı kararı (eksik) | 2026-11-30 |\n| 6. Ses ve müzik | Müzik yerleşimi, seviye dengesi | verilmemiş | 5; müzik ve lisans (eksik) | 2026-11-30 |\n| 7. Renk | Düzeltme ve dört Reels arası tutarlılık | verilmemiş | 5; look/LUT bilgisi (eksik) | 2026-11-30 |\n| 8. Foto işleme (FOTO-PAL) | 15 fotonun düzeltme/rötuş/kırpması | verilmemiş | 3; foto özellikleri (eksik) | 2026-11-29 – 2026-11-30 |\n| 9. Export ve QC | Aşağıdaki kontrol listesi | verilmemiş | 6, 7, 8; teknik özellikler (eksik) | 2026-11-30 |\n| 10. İnceleme için teslim | Dosyaların sahibin incelemesine bırakılması (gönderim sahip tarafından) | verilmemiş | 9; onay süreci (eksik) | 2026-11-30 |\n\nRisk: tek günlük pencerede 4 Reels + 15 foto, revizyon turu için pay bırakmıyor. 2026-11-30 tesliminin saat sınırı ve \"nihai mi, ilk onay kurgusu mu\" olduğu bilinmiyor (bkz. Missing information).\n\n## Structure proposal\n\nAşağıdaki her şey **öneri**dir; kaynakta içerik, konu veya çekim bilgisi olmadığından içerikten bağımsız, genel bir iskelettir. Belirli bir çekim tarif edilmemiştir.\n\nHer Reels için iskelet (öneri):\n1. **Açılış kancası (öneri):** ilk saniyelerde en güçlü tek görüntü; hangisi olduğu seçim aşamasında belirlenir.\n2. **Bağlam (öneri):** Palace'ın o Reels'te anlattığı konunun tanıtılması — konu sahipten gelmeli.\n3. **Gövde (öneri):** müziğin ritmine göre kesilmiş ana bölüm.\n4. **Kapanış (öneri):** marka/çağrı kartı — logo ve metin sağlanırsa.\n\nKısa versiyonların türetilmesi (öneri): Brifte ana kurgu veya kısa versiyon tanımlı değil. Eğer sahip dört Reels'in ortak bir ana kurgudan türetilmesini isterse, öneri: önce ana kurgu kilitlenir, her kısa versiyon ana kurgunun bir bölümünün kendi kancası ve kapanışıyla yeniden kesilmesiyle üretilir. Dört Reels bağımsız konularsa (kartların ayrı olması bunu düşündürüyor — yorum), her biri kendi seçkisinden ayrı kurgulanır; ortak olan yalnızca kapanış kartı, yazı stili ve renk olur.\n\n## Sound, music and colour\n\nBrifte ses, müzik veya renk için hiçbir kısıt yazmıyor. Bu nedenle:\n\n- **Müzik:** parça, kaynak ve lisans belirtilmemiş. Lisans kanıtı (veya Instagram içi ses kullanılacağı kararı) sahipten gelmeden hiçbir müzik nihai kurguya kilitlenmemeli. Ticari bir hesap (restoran) için kullanım hakkının sahip tarafından teyidi gerekir.\n- **Ses:** ortam sesi, seslendirme veya yalnızca müzik — belirtilmemiş.\n- **Renk:** look, LUT, marka kılavuzu veya referans yok; kamera/log profili bilinmiyor. Varsayılan öneri: nötr düzeltme ve dört Reels ile 15 foto arasında tutarlılık; stilize look ancak sahip onayıyla.\n- **Onay ihtiyaçları:** müzik seçimi, renk yönü, ekran yazıları/logo kullanımı ve nihai kurgular için kimin onay vereceği (sahip / Palace) brifte yok.\n- **Kişi izinleri:** tanınabilir misafir/personel görüntüsü için yayın izni durumu bilinmiyor.\n\n## Photo work\n\nBrif 15 fotoluk bir seri belirtiyor (brief.md:8), iş kartı FOTO-PAL (brief.md:11). Bunun dışında hiçbir ayrıntı yok.\n\n- Kapsam: 15 foto — brief.md:8\n- Planlanan iş (öneri): seçim → temel düzeltme (pozlama, beyaz dengesi) → Reels ile uyumlu renk → kırpma → export.\n- Bilinmeyenler: ham kare sayısı, seçimi kimin yapacağı, rötuş düzeyi, kırpma oranı, çözünürlük, dosya formatı, renk alanı, dosya adlandırma (bkz. Missing information).\n\n## Export and QC checklist\n\nTeknik değerler brifte olmadığı için maddeler \"sahibin verdiği özelliğe göre\" yazıldı; değer uydurulmadı.\n\n- [ ] Reels adedi 4, hepsi mevcut (brief.md:7)\n- [ ] Foto adedi 15, hepsi mevcut (brief.md:8)\n- [ ] Her dosya doğru iş kartıyla eşleşiyor: NM 12.6, NM 12.7, NM 12.8, NM 12.9, FOTO-PAL (brief.md:11)\n- [ ] En-boy oranı, çözünürlük, kare hızı sahibin verdiği özelliğe uygun (özellik eksik)\n- [ ] Süreler sahibin verdiği sınıra uygun (özellik eksik)\n- [ ] Codec/bitrate/dosya formatı sahibin verdiği özelliğe uygun (özellik eksik)\n- [ ] Altyazı/ekran yazısı: istenip istenmediği netleşti; istendiyse yazım kontrolü yapıldı ve arayüzün kapattığı alanların dışında (karar eksik)\n- [ ] Palace adı ve varsa tüm metinler doğru yazılmış\n- [ ] Müzik lisans kanıtı dosyalandı (kaynak eksik)\n- [ ] Ses seviyeleri dört Reels arasında tutarlı; kırpılma (clipping) yok\n- [ ] Renk dört Reels ve 15 foto arasında tutarlı\n- [ ] Siyah kare, flash frame, çevrimdışı medya, kesik son kare yok — her export baştan sona izlendi\n- [ ] Fotolar: çözünürlük, format, renk alanı sahibin verdiği özelliğe uygun (özellik eksik)\n- [ ] Dosya adlandırma sahibin kuralına uygun (kural eksik)\n- [ ] Tanınabilir kişiler için izin durumu sahip tarafından teyit edildi\n- [ ] Dosyalar sahibin incelemesi için hazır; gönderim/yayın sahip tarafından yapılacak\n\n## Missing information\n\nKaynakta bulunmayan ve sahipten gelmesi gereken bilgiler (hepsi report_missing ile kaydedildi):\n\n1. **İçerik ve malzeme:** Her Reels'in (NM 12.6–12.9) konusu; hangi çekim hangi karta ait; çekim listesi / shot log; malzemenin konumu. \"Her kart = bir Reels\" varsayımı doğru mu?\n2. **Reels teknik özellikleri:** süre, en-boy oranı, çözünürlük, kare hızı, codec/bitrate, dosya adlandırma, teslim kanalı.\n3. **Altyazı / ekran yazısı:** isteniyor mu, hangi dil(ler), gömülü mü ayrı dosya mı, metni kim sağlıyor.\n4. **Müzik ve ses:** parça, lisans kaynağı/kanıtı, seslendirme veya ortam sesi kullanımı.\n5. **Renk ve marka:** look/LUT, marka kılavuzu, logo, font, referans Reels, kamera/log profili.\n6. **Foto serisi (FOTO-PAL):** ham kare sayısı, seçimi kimin yapacağı, rötuş kapsamı, kırpma oranı, çözünürlük, format, renk alanı.\n7. **Onay süreci:** kim onaylar, kaç revizyon turu, 2026-11-30 günü saat sınırı, teslimin nihai mi ilk onay kurgusu mu olduğu.\n8. **Görev listesi tahminleri:** NM 12.6–12.9 ve FOTO-PAL kartlarının içeriği ve saat tahminleri.\n9. **İzinler:** tanınabilir misafir/personel için yayın izni durumu.\n\n## Not done\n\nHiçbir şey gönderilmedi, yayınlanmadı, imzalanmadı, faturalandırılmadı veya değiştirilmedi. Bu belge yalnızca insan incelemesi için bir plandır. Kurgu yapılmadı, hiçbir dosya export edilmedi, çekim malzemesi görülmedi; Premiere Pro projesi veya otomasyon skill'leri çalıştırılmadı; müşteriyle veya başka biriyle iletişim kurulmadı.\n"
  }
 }
