@@ -11,6 +11,11 @@
 
 **İngilizce — `school.lesson_plan`.** From approved course notes, one GNR lesson plan: target verb, the single dimension raised, a 6–8 rung sentence ladder with two Socratic hints per rung, natural repetition, a separate direct-correction drill, a self-correction and transfer check.
 
+## Third department: Management Skills
+Opened 2026-11-29 at the owner's request. First topic: time management. It has no agent or workflow in the core yet; it is a course list in Subreal Manager (Antrenman screen) and a desk on the Language School floor.
+
+**Course scores.** The owner asked for CA and PA out of 200. They are Claude's labelled estimates, not measurements: CA = the course itself (provider credibility 70 + rating and review volume 70 + scope 60); PA = expected effect for the owner (fit to a multi-project freelance routine 80 + actionability and length 60 + what it adds to his existing pomodoro/block system 60). Platform figures were taken from search listings on 2026-11-29; course pages were not opened one by one and no course was watched. Two Udemy entries link to the topic page because their course URLs were not found.
+
 **Never.** Claims learning gains without a later assessment; exposes learner answers or individual learner records to presentation clients; sends anything to learners.
 
 **Status.** German: one live review run (attempts typed by Claude as a test, not by a learner). English: see run records; the only input so far is a synthetic course note. No real learner data has been used. A real GNR deck and the owner's own course material are not in the system yet.

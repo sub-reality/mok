@@ -192,6 +192,18 @@
       "place": "İngilizce Bölümü · derslik, öğretmen masası",
       "agent": "school-english-planner",
       "definition": ".claude/agents/school-english-planner.md"
+    },
+    {
+      "id": "mgmt-skills",
+      "name": "Management Skills",
+      "role": "Yönetim becerileri bölümü · ilk konu: zaman yönetimi (kurs listesi Antrenman ekranında)",
+      "office": "school",
+      "room": "okul",
+      "slot": 14,
+      "place": "Management Skills · ön masa",
+      "project": "management-skills",
+      "definition": "docs/charters/school.md",
+      "open": "Zaman yönetimi: listeden ilk kursu seç ve bir başlangıç tarihi yaz"
     }
   ]
 }
